@@ -1,0 +1,109 @@
+item,repo_id,created,points,comments,title
+50931073,1169269856,2026-12-17,2,0,HimitsuShell: Compile shell scripts to self contained obfuscated executables
+50932006,1499579053,2026-12-17,2,0,Jarvis-arc: ESP32-S3 voice and USB Windows overtake firmware
+50933973,1494263296,2026-12-17,2,1,"OXIL: Hybrid Rust/Metal LLM engine (3.3s 500K cold start, 162 tok/s M1 Max)"
+50935767,1440041279,2026-12-17,2,0,Show HN: Thencee: A multiplayer interface for team and agent context
+50935770,1476828520,2026-12-17,1,0,LastPNG: a Rust PNG encoder 22x faster than libpng with smaller output
+50936130,1903522,2026-12-17,259,116,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+50936229,1903522,2026-12-17,2,0,CVE-2026-151113: PHP Apache module use-after-free during internal redirects
+50940680,1469826607,2026-12-17,2,1,Show HN: Coffeehouse – Chat rooms for your team's coding agents
+50940685,1481230721,2026-12-17,2,0,Really?
+50944529,1500600573,2026-12-17,3,0,Win7on486
+50946046,1499891218,2026-12-18,118,69,"GCC, Clang and Rust string sorting is quadratically slow"
+50946799,1234440702,2026-12-18,2,0,Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
+50948060,1442163746,2026-12-18,3,0,"Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
+50948095,1486124057,2026-12-18,1,0,RustJX: Rust framework for server-rendered React and deploy a single executable
+50949502,1499705144,2026-12-18,1,0,Skydive Alternative with Local Model
+50949503,1497227006,2026-12-18,3,0,"Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive"
+50949802,1169269856,2026-12-18,1,2,HimitsuShell: Compile bash scripts to standalone obfuscated executables
+50950171,1494813658,2026-12-18,2,0,"Cross-compile portable Rust binaries without Docker, GCC"
+50950847,1500324459,2026-12-18,4,0,Show HN: VeriDSH – DeepSeek Harness with a formally verified Rust kernel
+50950914,1903522,2026-12-18,1,2,MySQL string escaping in PHP mysqlnd can bypass with the gb18030 charset
+50950997,1502041073,2026-12-18,186,49,Show HN: Supergif – Rethinking GIF compression 38 years later
+50951806,1402635154,2026-12-18,1,1,First Agentic Hobby OS Release
+50952559,1499594055,2026-12-18,1,0,Show HN: Self-hosted antifraud that stops bot farms from abusing free trials
+50953035,1476828520,2026-12-18,2,0,LastPNG: Smaller PNGs in less time than every compressor tested
+50953648,1499789072,2026-12-18,2,1,Perplexity Computer in the Terminal
+50953800,1171874144,2026-12-18,1,0,Stabileo: Structural Analysis and Design OSS
+50954306,1135339607,2026-12-18,3,0,"Sparkle: A type-safe, formally verifiable HDL compiler in Lean 4"
+50956385,1398732423,2026-12-18,1,0,Show HN: Rewind – A deterministic VM finding bugs and replaying execution
+50956530,1501868908,2026-12-18,424,122,Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)
+50956973,1460095534,2026-12-18,5,0,Show HN: Single-file offline HTML tool to watermark and redact ID card scans
+50963623,1499141434,2026-12-19,1,0,Show HN: The Open Source Alternative for Open AI Skydive Powered by Cua Driver
+50964416,1501212057,2026-12-19,29,11,Show HN: A live map of what your agents are doing
+50967359,1414367931,2026-12-19,1,2,Command and Conquer: Red Alert 2 – Yuri's Revenge – Decompiled from Source
+50967734,1500533390,2026-12-19,4,0,"Show HN: Chicane, a proxy that answers AI pentest agents with fake secrets"
+50973587,1503826799,2026-12-20,5,0,Poseidon's Kiss
+50974980,1402635154,2026-12-20,3,2,Veda v0.1.0 Is Out
+50975226,1491928991,2026-12-20,1,0,Anthropic GDPR Toolkit
+50976432,1169269856,2026-12-20,1,0,Show HN: HimitsuShell – Compile bash scripts to self contained obfuscated binary
+50976523,1504122526,2026-12-20,2,0,Silent GPT-6.3-Astra → GPT-5.6-Luna Account Downgrades
+50977377,1504466829,2026-12-20,155,15,Show HN: Open list of 51 direct cancellation links and refund dispute scripts
+50978031,1469799088,2026-12-20,1,0,"Karkhana – AI agents that state their code's promises, checked by a gate"
+50978216,1396309746,2026-12-20,1,1,Anemll: Qwen4 35B-A3B on iPhone Duo
+50978303,1330298097,2026-12-20,15,17,Show HN: Vespin – a Slack style workspace for coding agents
+50978443,1304407094,2026-12-20,2,0,We checked the token-savings claims in 52 submissions to an AI cost list
+50979224,1503467925,2026-12-20,2,0,Mote.gs: Whole worlds as Gaussian Splats from a density field in WebGPU
+50980722,1439210857,2026-12-20,1,0,Reproducible Research on the Voynich Manuscript
+50981702,1481229066,2026-12-20,1,0,"NERFAudit: Forensic evaluator of AI nerfing, refusals, session-sticky downgrades"
+50982424,1488074814,2026-12-20,72,31,"slean: A faster, drop-in Lean 4 toolchain that just works"
+50982953,1504669550,2026-12-20,1,0,Iron5G – Rust 5G Network Simulation
+50985920,1433902758,2026-12-21,1,0,Show HN: Friday Code – Orchestrate any coding tool across various machines
+50987782,975734319,2026-12-21,2,1,OpenCode lets AI agents bypass file permissions and calls it a feature request
+50988460,1502027403,2026-12-21,1,0,SB Reconcile:Determine how UEFI Secure Boot configuration differs from snapshot
+50988465,1491363123,2026-12-21,1,0,Show HN: Tokrim – A local Rust proxy that compacts CLI output for coding agents
+50989593,1504881537,2026-12-21,2,0,NemoSand: DeepSeek-v4.1 196.6B engrams with NemoChonk-Nano-95B
+50990606,1374079967,2026-12-21,2,1,"Lonewolf 0.4 – A standalone XMPP server in Rust, now with group chat (MUC)"
+50990697,1502519581,2026-12-21,1,0,Show HN: ZeroKit – Direct-to-Metal UI for macOS and iOS
+50991190,1501270114,2026-12-21,1,0,Show HN: Video-call an AI clone of yourself while it uses your computer
+50991334,1499574298,2026-12-21,1,1,"GH mobile, no Microsoft slop and fixing all known issues"
+50991979,34526884,2026-12-21,1,0,Ant Design's Christmas Easter Egg (2018)
+50993012,1472352664,2026-12-21,13,0,"Install packages from AUR, brew, nixpkgs and more on all distros with nami"
+50993282,1501270114,2026-12-21,1,0,A live AI clone of yourself that uses your computer and answers video calls
+50993754,1169269856,2026-12-21,1,0,HimitsuShell: Compile bash scripts into self contained executables
+50994101,1450365594,2026-12-21,1,0,"RustChrome: A small, privacy-first browser in Rust"
+50994313,1321710548,2026-12-21,1,0,"Iyi: A friendly, fast programming language for people and their agents"
+50995450,1430975537,2026-12-21,20,1,Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno
+50995790,1470495599,2026-12-21,2,0,Show HN: SwarmCNS – A Central Nervous System for Swarms of Agents
+50996122,222824662,2026-12-21,2,0,Dagger 1.0
+50998039,1281658485,2026-12-21,1,0,Arcanum Unity – Reimplementation of the Original RPG by Troika Games
+50998827,1376511127,2026-12-21,1,0,Show HN: Rashomon – Autosteer for Claude Code
+50999919,1202385077,2026-12-22,1,0,How HN: Aura – general rule-learning AI draws full-strength Stockfish 19
+51000052,1504669349,2026-12-22,2,0,Kestrel: Control a Real iPhone over USB or Wi-Fi from an MCP
+51000513,1387908519,2026-12-22,5,0,"An open-source, local-first infinite-canvas design tool"
+51000902,824874689,2026-12-22,2,0,Cline: Open-source AI coding agent for VS Code
+51001321,937253475,2026-12-22,2,1,Claude Code now has an env var to disable subagent progress summaries
+51001491,1506488310,2026-12-22,141,27,"Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
+51003133,1485805570,2026-12-22,3,0,Gitilla - another GUI for Git
+51003179,1504695326,2026-12-22,2,0,Active iOS Exploits in the Wild
+51006161,1404501495,2026-12-22,1,0,Show HN: Tivano – A native macOS app that runs your coding agents as a team
+51006233,1507059645,2026-12-22,2,1,I've cracked Silent dictation and all you need is a Mac
+51006973,1491363123,2026-12-22,1,0,Show HN: Tokrim – Rule-based CLI output compactor for coding agents (Rust)
+51007067,1500940110,2026-12-22,6,3,"Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go"
+51007786,1169269856,2026-12-22,1,0,HimitsuShell: Compile bash scripts into self contained obfuscated executables
+51009485,1501118959,2026-12-22,4,4,Show HN: Vibe Typing – Type without moving your fingers
+51010129,1479438553,2026-12-22,69,12,Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown
+51010244,1476861668,2026-12-22,2,0,LibreOffice Writer and MS Word alternative with high fidelity
+51011192,1506940143,2026-12-22,80,25,"Show HN: Dardo, a super fast open source Rust reimplementation of Skydive"
+51014864,1503354475,2026-12-22,3,1,Rust port of the React Compiler on top of Oxc
+51016887,1407655116,2026-12-23,131,61,Tiny Hat Linux – the new distro for old computers
+51017106,1409334756,2026-12-23,1,1,Awesomic – AI workspace for your team
+51017713,1498715028,2026-12-23,31,4,"Show HN: Kitbash-UI, UI component library for your software dev factories"
+51018500,1337922113,2026-12-23,2,0,Show HN: Just Dashboard – a self-hosted control panel for a single Linux server
+51018747,679343504,2026-12-23,2,0,Cognee: Open-source agent memory SDK
+51019279,1468552698,2026-12-23,19,24,"Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom"
+51020493,1274327218,2026-12-23,3,0,Honey (I Shrunk the AI)
+51020577,1169269856,2026-12-23,1,0,Show HN: HimitsuShell – How to Hide Bash Scripts from Kernel Tracing
+51021800,1504286955,2026-12-23,3,0,A zero-dependency WebAssembly tree-shaker in pure Odin
+51022309,1457552896,2026-12-23,1,1,"Show HN: Inkrail, an Offline vintage typewriter for deep thoughts."
+51023179,1502020214,2026-12-23,3,0,Community Sans
+51023814,1481915615,2026-12-23,1,0,"Show HN: PastePlus – Native clipboard, screenshot and recorder (Swift / WinUI 3)"
+51024805,1485223562,2026-12-23,2,2,Uniscope: Evidence-backed feedback loop for your UniFi network
+51026245,1491928991,2026-12-23,2,0,Anthropic / Claude Privacy Rights and GDPR Toolkit
+51026523,1503907577,2026-12-23,3,0,"Show HN: CatBox – Build your own local AI workspace (Claude, Codex, Gemini)"
+51026745,1504068280,2026-12-23,5,0,"Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook"
+51027603,1169269856,2026-12-23,1,0,HimitsuShell: Hiding Bash Scripts from Kernel Tracing
+51028038,1509008695,2026-12-23,2,2,I asked Claude Opus 5.6 for realistic engine sounds in pure C++
+51028330,1497131865,2026-12-23,3,0,Chicago Pro
+51030490,1450147149,2026-12-23,2,0,Matching Decompilation of Scarface: The World Is Yours (2006)
+51033454,599547518,2026-12-24,1,0,A high-throughput and memory-efficient inference and serving engine for LLMs
