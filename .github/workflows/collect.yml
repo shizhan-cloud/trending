@@ -14,6 +14,11 @@ name: Collect
 # a minute, and daily figures come from GitHub's own star history rather than
 # from the moment a total happened to be read.
 on:
+  # Daily at 08:37 UTC (16:37 Beijing): just after GitHub closes the day at
+  # 08:00 UTC, so the snapshot reads the day that just ended. Each run also
+  # refreshes store histories and backfills repositories that have none.
+  schedule:
+    - cron: "37 8 * * *"
   workflow_dispatch:
     inputs:
       refresh:
