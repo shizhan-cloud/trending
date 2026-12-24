@@ -14,11 +14,12 @@ name: Collect
 # a minute, and daily figures come from GitHub's own star history rather than
 # from the moment a total happened to be read.
 on:
-  # Daily at 08:37 UTC (16:37 Beijing): just after GitHub closes the day at
-  # 08:00 UTC, so the snapshot reads the day that just ended. Each run also
-  # refreshes store histories and backfills repositories that have none.
+  # Every 3 hours at :37, so the run at 08:37 UTC (16:37 Beijing) lands just
+  # after GitHub closes the day at 08:00 UTC and snapshots the day that just
+  # ended. The other runs only refresh histories and backfill new repositories
+  # with the hourly API quota (the site still publishes daily figures).
   schedule:
-    - cron: "37 8 * * *"
+    - cron: "37 */3 * * *"
   workflow_dispatch:
     inputs:
       refresh:
