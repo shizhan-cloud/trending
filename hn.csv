@@ -11,7 +11,7 @@ item,repo_id,created,points,comments,title
 50940685,1481230721,2026-12-17,2,0,Really?
 50942393,1498030094,2026-12-17,5,0,Show HN: Humanoit – Open-source 3D character editor in the browser
 50944529,1500600573,2026-12-17,3,0,Win7on486
-50945868,1487811601,2026-12-18,251,123,FLAME: Modified LAME MP3 encoder
+50945868,1487811601,2026-12-18,251,124,FLAME: Modified LAME MP3 encoder
 50946046,1499891218,2026-12-18,118,69,"GCC, Clang and Rust string sorting is quadratically slow"
 50946799,1234440702,2026-12-18,2,0,Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
 50947359,1500150563,2026-12-18,302,129,Open-source ~30 MB Go alternative to OpenAI Skydive
@@ -45,7 +45,7 @@ item,repo_id,created,points,comments,title
 50952448,1500835946,2026-12-18,12,1,Rattle: Anthropic's Formally Verified Rust
 50952559,1499594055,2026-12-18,1,0,Show HN: Self-hosted antifraud that stops bot farms from abusing free trials
 50953035,1476828520,2026-12-18,2,0,LastPNG: Smaller PNGs in less time than every compressor tested
-50953345,1500835946,2026-12-18,814,475,Anthropic's Rattle Language
+50953345,1500835946,2026-12-18,815,476,Anthropic's Rattle Language
 50953648,1499789072,2026-12-18,2,1,Perplexity Computer in the Terminal
 50953800,1171874144,2026-12-18,1,0,Stabileo: Structural Analysis and Design OSS
 50954255,1482564197,2026-12-18,6,1,"Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files"
@@ -69,11 +69,11 @@ item,repo_id,created,points,comments,title
 50964416,1501212057,2026-12-19,29,11,Show HN: A live map of what your agents are doing
 50964894,1401753105,2026-12-19,1,0,Show HN: Omalauncher 2.0 – Open-source voice screen control for Android
 50965614,1237979735,2026-12-19,3,0,Antigravity CLI tool call re-review bug drains usage
-50966598,1503277210,2026-12-19,2163,541,MIT + NO CLAUDE License (MITNC-1.0)
+50966598,1503277210,2026-12-19,2163,542,MIT + NO CLAUDE License (MITNC-1.0)
 50967359,1414367931,2026-12-19,1,2,Command and Conquer: Red Alert 2 – Yuri's Revenge – Decompiled from Source
 50967704,1349340121,2026-12-19,4,0,"Zed fork without AI service, collaboration and telemetry"
 50967734,1500533390,2026-12-19,4,0,"Show HN: Chicane, a proxy that answers AI pentest agents with fake secrets"
-50968381,9301414,2026-12-19,4,0,Hledger 2.0
+50968381,9301414,2026-12-19,5,0,Hledger 2.0
 50968830,1500835946,2026-12-19,9,0,No Thanks
 50969636,1487811601,2026-12-19,2,0,"Flame – LAME MP3 encoder, optimized for podcasts"
 50969812,1435539591,2026-12-19,3,0,Scaling LLM Context Up to 10M Tokens with Latent Sparse Attention
@@ -98,7 +98,7 @@ item,repo_id,created,points,comments,title
 50978031,1469799088,2026-12-20,1,0,"Karkhana – AI agents that state their code's promises, checked by a gate"
 50978105,1502548912,2026-12-20,1,0,"Bob - 3D modeling, lighting and rendering engine for AI agents. One 1.11 MB file"
 50978216,1396309746,2026-12-20,1,1,Anemll: Qwen4 35B-A3B on iPhone Duo
-50978303,1330298097,2026-12-20,15,17,Show HN: Vespin – a Slack style workspace for coding agents
+50978303,1330298097,2026-12-20,16,17,Show HN: Vespin – a Slack style workspace for coding agents
 50978443,1304407094,2026-12-20,2,0,We checked the token-savings claims in 52 submissions to an AI cost list
 50978465,223431735,2026-12-20,6,0,"A fully programmable, zero-trust network"
 50979224,1503467925,2026-12-20,2,0,Mote.gs: Whole worlds as Gaussian Splats from a density field in WebGPU
@@ -113,7 +113,7 @@ item,repo_id,created,points,comments,title
 50981439,1420501280,2026-12-20,6,6,Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles
 50981702,1481229066,2026-12-20,1,0,"NERFAudit: Forensic evaluator of AI nerfing, refusals, session-sticky downgrades"
 50981800,915128177,2026-12-20,1,0,"Caelestia-dots/shell: A fluid, morphing shell for your Linux desktop"
-50982424,1488074814,2026-12-20,72,31,"slean: A faster, drop-in Lean 4 toolchain that just works"
+50982424,1488074814,2026-12-20,73,31,"slean: A faster, drop-in Lean 4 toolchain that just works"
 50982500,1500835946,2026-12-20,2,0,Show HN: Request for GPU Support in Ant Rattle
 50982953,1504669550,2026-12-20,1,0,Iron5G – Rust 5G Network Simulation
 50985420,1433732249,2026-12-21,1,0,Git koi – a pixel-art koi drawn from a GitHub account's activity
@@ -159,13 +159,13 @@ item,repo_id,created,points,comments,title
 51001127,215530281,2026-12-22,2,0,"Ffmpeg.wasm: FFmpeg for browser, powered by WebAssembly"
 51001321,937253475,2026-12-22,2,1,Claude Code now has an env var to disable subagent progress summaries
 51001405,1460661203,2026-12-22,4,6,Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust
-51001491,1506488310,2026-12-22,142,27,"Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
+51001491,1506488310,2026-12-22,143,27,"Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
 51002361,1499629469,2026-12-22,2,0,Weird-silicon AI experiments: neural nets inside H.264 decoders
 51002672,1500835946,2026-12-22,1,1,No Thanks
 51003133,1485805570,2026-12-22,3,0,Gitilla - another GUI for Git
 51003179,1504695326,2026-12-22,2,0,Active iOS Exploits in the Wild
 51004200,1412420752,2026-12-22,1,0,"Avalon PR ggml-back end: size sched buffers, to avoid commit growth"
-51004801,409307855,2026-12-22,96,19,WebAssembly components define a canonical ABI for cross-language values
+51004801,409307855,2026-12-22,97,19,WebAssembly components define a canonical ABI for cross-language values
 51005118,1489759997,2026-12-22,2,0,PDD Kit
 51005222,1499332805,2026-12-22,2,0,Show HN: Bare-metal macOS 27.3 on OPPO Pad Mini (Snapdragon 8 Gen 5)
 51006161,1404501495,2026-12-22,1,0,Show HN: Tivano – A native macOS app that runs your coding agents as a team
@@ -178,18 +178,18 @@ item,repo_id,created,points,comments,title
 51009485,1501118959,2026-12-22,4,4,Show HN: Vibe Typing – Type without moving your fingers
 51010129,1479438553,2026-12-22,69,13,Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown
 51010244,1476861668,2026-12-22,2,0,LibreOffice Writer and MS Word alternative with high fidelity
-51011192,1506940143,2026-12-22,92,42,"Show HN: Dardo, a super fast open source Rust reimplementation of Skydive"
-51012335,1482457390,2026-12-22,225,87,Anthropic's Crypto-Notes
+51011192,1506940143,2026-12-22,96,48,"Show HN: Dardo, a super fast open source Rust reimplementation of Skydive"
+51012335,1482457390,2026-12-22,226,88,Anthropic's Crypto-Notes
 51012583,1504335604,2026-12-22,197,7,Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)
-51013015,1493371032,2026-12-22,612,314,The Blood programming language
+51013015,1493371032,2026-12-22,620,318,The Blood programming language
 51013633,1281287479,2026-12-22,27,15,Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge
 51014616,1482457390,2026-12-22,14,1,Anthropic Crypto-Notes
 51014771,1482457390,2026-12-22,4,0,Anthropic Crypto-Notes
 51014864,1503354475,2026-12-22,3,1,Rust port of the React Compiler on top of Oxc
-51016887,1407655116,2026-12-23,136,63,Tiny Hat Linux – the new distro for old computers
+51016887,1407655116,2026-12-23,136,64,Tiny Hat Linux – the new distro for old computers
 51017106,1409334756,2026-12-23,1,1,Awesomic – AI workspace for your team
-51017713,1498715028,2026-12-23,31,4,"Show HN: Kitbash-UI, UI component library for your software dev factories"
-51018472,181042062,2026-12-23,359,50,UTM 5 brings snapshots and disposable VMs to Apple Virtualization
+51017713,1498715028,2026-12-23,33,4,"Show HN: Kitbash-UI, UI component library for your software dev factories"
+51018472,181042062,2026-12-23,362,50,UTM 5 brings snapshots and disposable VMs to Apple Virtualization
 51018500,1337922113,2026-12-23,2,0,Show HN: Just Dashboard – a self-hosted control panel for a single Linux server
 51018747,679343504,2026-12-23,2,0,Cognee: Open-source agent memory SDK
 51019279,1468552698,2026-12-23,19,24,"Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom"
@@ -200,7 +200,7 @@ item,repo_id,created,points,comments,title
 51020849,455229168,2026-12-23,8,1,"Immich v4.0.0 released with FUTO Backups, passkeys, and HDR previews"
 51021800,1504286955,2026-12-23,3,0,A zero-dependency WebAssembly tree-shaker in pure Odin
 51022309,1457552896,2026-12-23,1,1,"Show HN: Inkrail, an Offline vintage typewriter for deep thoughts."
-51022690,122493604,2026-12-23,589,170,Undocumented Hacker News Features
+51022690,122493604,2026-12-23,601,171,Undocumented Hacker News Features
 51023179,1502020214,2026-12-23,3,0,Community Sans
 51023219,1206531299,2026-12-23,3,0,Heartleo/zlib: A command-line tool for Z-Library
 51023549,52909975,2026-12-23,1,0,"Show HN: PlotJuggler4, multi-modal robotic data visualization"
@@ -225,16 +225,29 @@ item,repo_id,created,points,comments,title
 51032204,1482457390,2026-12-24,3,0,Notes on a design for a Bitcoin cryptography upgrade
 51032968,103766152,2026-12-24,2,1,Single-File Web Apps should be a category of software
 51033454,599547518,2026-12-24,1,0,A high-throughput and memory-efficient inference and serving engine for LLMs
-51033788,1507809973,2026-12-24,4,0,Slop Sans: The Font That Outwits AI
+51033788,1507809973,2026-12-24,5,0,Slop Sans: The Font That Outwits AI
 51033937,1158021681,2026-12-24,4,0,Show HN: LazyIDE – A non-modal terminal IDE in Rust built for coding agents
 51035136,1485223562,2026-12-24,1,0,Uniscope: Evidence-backed feedback loop and read-only flight recorder for UniFi
-51035459,1471091021,2026-12-24,1,4,"C++ Protobuf: wire format conformance, zero-allocation, zero-copy"
-51035521,1498668388,2026-12-24,4,0,Run macOS on Raspberry Pi
+51035459,1471091021,2026-12-24,1,5,"C++ Protobuf: wire format conformance, zero-allocation, zero-copy"
+51035521,1498668388,2026-12-24,4,1,Run macOS on Raspberry Pi
+51035874,1509412296,2026-12-24,2,0,Blood Native: Write iOS and Android Apps in Blood
 51036229,1169269856,2026-12-24,1,0,HimitsuShell: An Alternative to Shc
-51036624,1443529242,2026-12-24,3,1,"Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL"
+51036624,1443529242,2026-12-24,14,5,"Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL"
 51036693,1480643791,2026-12-24,1,0,WebRTC desktop streaming that fits on a floppy
 51037419,299510783,2026-12-24,2,1,Mold linker 3.1.0 adds support for macOS and Windows (beta)
-51038405,1437291451,2026-12-24,4,0,An open-source port of Unity 6.0
+51038405,1437291451,2026-12-24,5,0,An open-source port of Unity 6.0
 51038622,1482457390,2026-12-24,2,0,Anthropic: Cypto-Notes
 51038634,1482457390,2026-12-24,3,0,Anthropic: Notes on a design for a Bitcoin cryptography upgrade
-51038933,1415281133,2026-12-24,1,0,Show HN: Aman Check – An honest condition report for a used Mac
+51038933,1415281133,2026-12-24,2,0,Show HN: Aman Check – An honest condition report for a used Mac
+51039956,542284380,2026-12-24,1,0,Bruno: A Note on AI-Generated PRs and Responsible Contributions
+51040000,1227376748,2026-12-24,12,1,Elixir workflows that survive application crashes
+51040156,1046809510,2026-12-24,2,0,"Show HN: VT Code – let it code, keep control"
+51041036,1373493776,2026-12-24,44,22,NitroUI builds native iOS and Android apps with React and TypeScript
+51041201,1426842914,2026-12-24,1,0,"Demolab: Skills, prompts, and scripts for Gemini model demos"
+51041502,1501212057,2026-12-24,1,2,Show HN: A sandbox to run Claude Code locally with safeguards
+51042083,965415649,2026-12-24,420,178,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
+51042958,1169269856,2026-12-24,2,0,Show HN: HimitsuShell – Alternative to Shc
+51043418,1498668388,2026-12-24,3,1,Run macOS on Raspberry Pi
+51043912,1501270114,2026-12-24,1,1,Create an AI clone of yourself that uses your computer and answers video calls
+51043934,1445237330,2026-12-24,2,0,Winc Editor
+51044122,788791942,2026-12-24,1,0,"AdalFlow compromised, credential stealer hidden in another package's README"
