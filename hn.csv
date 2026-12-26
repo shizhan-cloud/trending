@@ -120,7 +120,7 @@ item,repo_id,created,points,comments,title
 50985445,1499332805,2026-12-21,1,0,Native macOS on another Android tablet: Oppo pad mini
 50985910,215530281,2026-12-21,5,0,"Show HN: Run any FFmpeg operation in WASM / the browser, now on FFmpeg 9"
 50985920,1433902758,2026-12-21,1,0,Show HN: Friday Code – Orchestrate any coding tool across various machines
-50986171,1308157901,2026-12-21,28,1,Nvidia Open Computer Agent (NOCA)
+50986171,1308157901,2026-12-21,29,1,Nvidia Open Computer Agent (NOCA)
 50987782,975734319,2026-12-21,2,1,OpenCode lets AI agents bypass file permissions and calls it a feature request
 50988460,1502027403,2026-12-21,1,0,SB Reconcile:Determine how UEFI Secure Boot configuration differs from snapshot
 50988465,1491363123,2026-12-21,1,0,Show HN: Tokrim – A local Rust proxy that compacts CLI output for coding agents
@@ -159,7 +159,7 @@ item,repo_id,created,points,comments,title
 51000902,824874689,2026-12-22,2,0,Cline: Open-source AI coding agent for VS Code
 51001127,215530281,2026-12-22,2,0,"Ffmpeg.wasm: FFmpeg for browser, powered by WebAssembly"
 51001321,937253475,2026-12-22,2,1,Claude Code now has an env var to disable subagent progress summaries
-51001405,1460661203,2026-12-22,4,6,Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust
+51001405,1460661203,2026-12-22,5,7,Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust
 51001491,1506488310,2026-12-22,143,27,"Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals"
 51002361,1499629469,2026-12-22,2,0,Weird-silicon AI experiments: neural nets inside H.264 decoders
 51002672,1500835946,2026-12-22,1,1,No Thanks
@@ -177,17 +177,17 @@ item,repo_id,created,points,comments,title
 51007786,1169269856,2026-12-22,1,0,HimitsuShell: Compile bash scripts into self contained obfuscated executables
 51009245,1500835946,2026-12-22,1,0,No Thanks
 51009485,1501118959,2026-12-22,4,4,Show HN: Vibe Typing – Type without moving your fingers
-51010129,1479438553,2026-12-22,69,14,Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown
+51010129,1479438553,2026-12-22,70,14,Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown
 51010244,1476861668,2026-12-22,2,0,LibreOffice Writer and MS Word alternative with high fidelity
 51011192,1506940143,2026-12-22,96,56,"Show HN: Dardo, a super fast open source Rust reimplementation of Skydive"
 51012335,1482457390,2026-12-22,226,88,Anthropic's Crypto-Notes
 51012583,1504335604,2026-12-22,197,7,Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)
-51013015,1493371032,2026-12-22,626,318,The Blood programming language
+51013015,1493371032,2026-12-22,627,318,The Blood programming language
 51013633,1281287479,2026-12-22,27,15,Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge
 51014616,1482457390,2026-12-22,14,1,Anthropic Crypto-Notes
 51014771,1482457390,2026-12-22,4,0,Anthropic Crypto-Notes
 51014864,1503354475,2026-12-22,3,1,Rust port of the React Compiler on top of Oxc
-51016887,1407655116,2026-12-23,137,64,Tiny Hat Linux – the new distro for old computers
+51016887,1407655116,2026-12-23,137,65,Tiny Hat Linux – the new distro for old computers
 51017106,1409334756,2026-12-23,1,1,Awesomic – AI workspace for your team
 51017713,1498715028,2026-12-23,34,4,"Show HN: Kitbash-UI, UI component library for your software dev factories"
 51018472,181042062,2026-12-23,363,50,UTM 5 brings snapshots and disposable VMs to Apple Virtualization
@@ -201,7 +201,7 @@ item,repo_id,created,points,comments,title
 51020849,455229168,2026-12-23,8,1,"Immich v4.0.0 released with FUTO Backups, passkeys, and HDR previews"
 51021800,1504286955,2026-12-23,3,0,A zero-dependency WebAssembly tree-shaker in pure Odin
 51022309,1457552896,2026-12-23,1,1,"Show HN: Inkrail, an Offline vintage typewriter for deep thoughts."
-51022690,122493604,2026-12-23,610,171,Undocumented Hacker News Features
+51022690,122493604,2026-12-23,611,171,Undocumented Hacker News Features
 51023179,1502020214,2026-12-23,3,0,Community Sans
 51023219,1206531299,2026-12-23,3,0,Heartleo/zlib: A command-line tool for Z-Library
 51023549,52909975,2026-12-23,1,0,"Show HN: PlotJuggler4, multi-modal robotic data visualization"
@@ -227,7 +227,7 @@ item,repo_id,created,points,comments,title
 51032204,1482457390,2026-12-24,3,0,Notes on a design for a Bitcoin cryptography upgrade
 51032968,103766152,2026-12-24,2,1,Single-File Web Apps should be a category of software
 51033454,599547518,2026-12-24,1,0,A high-throughput and memory-efficient inference and serving engine for LLMs
-51033788,1507809973,2026-12-24,5,0,Slop Sans: The Font That Outwits AI
+51033788,1507809973,2026-12-24,6,0,Slop Sans: The Font That Outwits AI
 51033937,1158021681,2026-12-24,4,0,Show HN: LazyIDE – A non-modal terminal IDE in Rust built for coding agents
 51035136,1485223562,2026-12-24,1,0,Uniscope: Evidence-backed feedback loop and read-only flight recorder for UniFi
 51035459,1471091021,2026-12-24,1,5,"C++ Protobuf: wire format conformance, zero-allocation, zero-copy"
@@ -247,13 +247,13 @@ item,repo_id,created,points,comments,title
 51039956,542284380,2026-12-24,1,0,Bruno: A Note on AI-Generated PRs and Responsible Contributions
 51040000,1227376748,2026-12-24,13,2,Elixir workflows that survive application crashes
 51040156,1046809510,2026-12-24,2,0,"Show HN: VT Code – let it code, keep control"
-51041036,1373493776,2026-12-24,65,43,NitroUI builds native iOS and Android apps with React and TypeScript
+51041036,1373493776,2026-12-24,65,44,NitroUI builds native iOS and Android apps with React and TypeScript
 51041201,1426842914,2026-12-24,1,0,"Demolab: Skills, prompts, and scripts for Gemini model demos"
 51041502,1501212057,2026-12-24,1,2,Show HN: A sandbox to run Claude Code locally with safeguards
-51042083,965415649,2026-12-24,515,231,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
+51042083,965415649,2026-12-24,520,231,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
 51042958,1169269856,2026-12-24,2,0,Show HN: HimitsuShell – Alternative to Shc
 51043418,1498668388,2026-12-24,3,1,Run macOS on Raspberry Pi
-51043687,1510093841,2026-12-24,88,69,Ombrine – a web browser written from scratch in Go
+51043687,1510093841,2026-12-24,90,70,Ombrine – a web browser written from scratch in Go
 51043912,1501270114,2026-12-24,1,2,Create an AI clone of yourself that uses your computer and answers video calls
 51043934,1445237330,2026-12-24,4,0,Winc Editor
 51044122,788791942,2026-12-24,1,0,"AdalFlow compromised, credential stealer hidden in another package's README"
@@ -264,17 +264,19 @@ item,repo_id,created,points,comments,title
 51047638,1504068280,2026-12-25,2,0,"imsg: Pure-Rust iMessage protocol client, CLI, and protocol cookbook"
 51047784,1193079082,2026-12-25,3,1,SVT-AV2 0.1
 51049245,170185910,2026-12-25,2,0,DOjS Version 1.15.0 (Tenance the main)
-51049698,808045485,2026-12-25,115,41,"Ladybird 2026.52.0 (alpha); password manager improvements, among others"
+51049698,808045485,2026-12-25,158,57,"Ladybird 2026.52.0 (alpha); password manager improvements, among others"
 51050578,1402635154,2026-12-25,2,0,"Veda 0.2.0 Runs Local LLM, TTS, and STT"
 51051176,1488658742,2026-12-25,5,1,"Whizzler Rust Compiler: 2.8x faster incremental compile, 82% less worktree space"
 51052289,357728969,2026-12-25,3,0,"Show HN: Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7"
 51052512,1287084556,2026-12-25,1,0,"Pl_mail: Self-hosted, Gmail-style mail client"
 51052680,20773773,2026-12-25,2,0,Project Skymetal: Incrementally Porting Bazel from Java to Rust
-51053113,1506733899,2026-12-25,90,10,Hy4.1 Flash
-51053511,1476825662,2026-12-25,83,27,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+51053113,1506733899,2026-12-25,149,39,Hy4.1 Flash
+51053511,1476825662,2026-12-25,153,86,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
 51053886,1458230995,2026-12-25,2,0,nit: Code Review for Power Users
 51053889,1461163097,2026-12-25,3,0,CleverLang: Fast systems programming language with formal verification built-in
 51054189,133444044,2026-12-25,3,0,Fairlearn: A Python package to assess and improve fairness of ML models
-51054518,1273885219,2026-12-25,2,0,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
+51054518,1273885219,2026-12-25,4,0,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
 51054631,1401308550,2026-12-25,2,0,Into the Woods: Bringing Animated Forests to Real-Time Path Tracing
-51054931,627735,2026-12-25,2,0,Adminer pre-auth RCE (CVSS 9.8): NUL byte in database name runs code
+51054931,627735,2026-12-25,3,0,Adminer pre-auth RCE (CVSS 9.8): NUL byte in database name runs code
+51056867,1154470875,2026-12-26,2,0,Show HN: LabWired is an open HW simulator. Design electronics in the browser
+51057655,1401753105,2026-12-26,2,0,A Wayland compositor written in Kotlin for Linux apps on Android
