@@ -192,7 +192,7 @@ item,repo_id,created,points,comments,title
 51016887,1407655116,2026-12-23,138,65,Tiny Hat Linux – the new distro for old computers
 51017106,1409334756,2026-12-23,1,1,Awesomic – AI workspace for your team
 51017713,1498715028,2026-12-23,34,4,"Show HN: Kitbash-UI, UI component library for your software dev factories"
-51018472,181042062,2026-12-23,366,50,UTM 5 brings snapshots and disposable VMs to Apple Virtualization
+51018472,181042062,2026-12-23,367,49,UTM 5 brings snapshots and disposable VMs to Apple Virtualization
 51018500,1337922113,2026-12-23,2,0,Show HN: Just Dashboard – a self-hosted control panel for a single Linux server
 51018747,679343504,2026-12-23,2,0,Cognee: Open-source agent memory SDK
 51019279,1468552698,2026-12-23,20,24,"Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom"
@@ -225,6 +225,7 @@ item,repo_id,created,points,comments,title
 51027980,1370660373,2026-12-23,2,0,Ow HN: TECHO5 – Alpine Linux Replaces Fire OS and Alexa on 15 Amazon Echos
 51028038,1509008695,2026-12-23,2,2,I asked Claude Opus 5.6 for realistic engine sounds in pure C++
 51028330,1497131865,2026-12-23,3,0,Chicago Pro
+51029514,1489277800,2026-12-23,1,0,Show HN: Zero WebGL optical engine for the web
 51030490,1450147149,2026-12-23,2,0,Matching Decompilation of Scarface: The World Is Yours (2006)
 51031077,1049844915,2026-12-24,3,0,"Show HN: AI Content Studio – open-source, looking for partners/developers"
 51031593,1506638299,2026-12-24,1,0,Show HN: TizenForge – Run Android Apps on Your Samsung TV
@@ -239,7 +240,7 @@ item,repo_id,created,points,comments,title
 51035874,1509412296,2026-12-24,2,0,Blood Native: Write iOS and Android Apps in Blood
 51036229,1169269856,2026-12-24,1,0,HimitsuShell: An Alternative to Shc
 51036624,1443529242,2026-12-24,17,5,"Show HN: Str – fast, Z3-verified x86-64 string library in a custom SIMD DSL"
-51036693,1480643791,2026-12-24,2,0,"Tailremote, a WebRTC desktop streaming that fits on a floppy"
+51036693,1480643791,2026-12-24,65,22,"Tailremote, a WebRTC desktop streaming that fits on a floppy"
 51036912,1506733899,2026-12-24,4,0,Hy4.1-Flash
 51037202,1506430594,2026-12-24,84,37,Show HN: BUSE – Block Devices in Userspace
 51037419,299510783,2026-12-24,2,1,Mold linker 3.1.0 adds support for macOS and Windows (beta)
@@ -255,7 +256,7 @@ item,repo_id,created,points,comments,title
 51041036,1373493776,2026-12-24,65,47,NitroUI builds native iOS and Android apps with React and TypeScript
 51041201,1426842914,2026-12-24,1,0,"Demolab: Skills, prompts, and scripts for Gemini model demos"
 51041502,1501212057,2026-12-24,1,2,Show HN: A sandbox to run Claude Code locally with safeguards
-51042083,965415649,2026-12-24,529,232,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
+51042083,965415649,2026-12-24,529,233,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
 51042958,1169269856,2026-12-24,2,0,Show HN: HimitsuShell – Alternative to Shc
 51043418,1498668388,2026-12-24,3,1,Run macOS on Raspberry Pi
 51043687,1510093841,2026-12-24,92,72,Ombrine – a web browser written from scratch in Go
@@ -264,23 +265,23 @@ item,repo_id,created,points,comments,title
 51044122,788791942,2026-12-24,1,0,"AdalFlow compromised, credential stealer hidden in another package's README"
 51045739,1509272816,2026-12-25,1,0,Halo 2 has been decompiled
 51045865,1461522454,2026-12-25,3,0,WinRust: Windows in Rust
-51046697,1421757263,2026-12-25,6,1,ReBIOS: Get legacy BIOS back on UEFI-only systems
+51046697,1421757263,2026-12-25,7,1,ReBIOS: Get legacy BIOS back on UEFI-only systems
 51047474,1414469721,2026-12-25,2,0,Orion2 Redone
 51047638,1504068280,2026-12-25,2,0,"imsg: Pure-Rust iMessage protocol client, CLI, and protocol cookbook"
 51047784,1193079082,2026-12-25,3,1,SVT-AV2 0.1
 51048143,1510853033,2026-12-25,2,0,Show HN: Spamml – 844KB model for detecting email Spam / Phishing
-51048456,1511326423,2026-12-25,98,59,Show HN: Open-source Pixel Art games harness
+51048456,1511326423,2026-12-25,98,61,Show HN: Open-source Pixel Art games harness
 51049245,170185910,2026-12-25,2,0,DOjS Version 1.15.0 (Tenance the main)
-51049698,808045485,2026-12-25,214,77,"Ladybird 2026.52.0 (alpha); password manager improvements, among others"
+51049698,808045485,2026-12-25,216,77,"Ladybird 2026.52.0 (alpha); password manager improvements, among others"
 51050578,1402635154,2026-12-25,2,0,"Veda 0.2.0 Runs Local LLM, TTS, and STT"
 51051176,1488658742,2026-12-25,5,1,"Whizzler Rust Compiler: 2.8x faster incremental compile, 82% less worktree space"
 51051509,1465322882,2026-12-25,61,61,"Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview"
 51051890,1489720466,2026-12-25,93,15,Show HN: Rogue – Edit open-weight language models without using a refusal vector
 51052289,357728969,2026-12-25,3,0,"Show HN: Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7"
 51052512,1287084556,2026-12-25,1,0,"Pl_mail: Self-hosted, Gmail-style mail client"
-51052680,20773773,2026-12-25,188,46,Project Skymetal: Incrementally Porting Bazel from Java to Rust
+51052680,20773773,2026-12-25,194,47,Project Skymetal: Incrementally Porting Bazel from Java to Rust
 51053113,1506733899,2026-12-25,195,66,Hy4.1 Flash
-51053511,1476825662,2026-12-25,219,156,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+51053511,1476825662,2026-12-25,220,156,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
 51053611,1452017008,2026-12-25,1,0,"Flowdown – Fast, Efficient Streaming Markdown for React and TUIs"
 51053886,1458230995,2026-12-25,2,0,nit: Code Review for Power Users
 51053889,1461163097,2026-12-25,3,0,CleverLang: Fast systems programming language with formal verification built-in
@@ -288,33 +289,52 @@ item,repo_id,created,points,comments,title
 51054518,1273885219,2026-12-25,27,0,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
 51054631,1401308550,2026-12-25,2,0,Into the Woods: Bringing Animated Forests to Real-Time Path Tracing
 51054931,627735,2026-12-25,3,0,Adminer pre-auth RCE (CVSS 9.8): NUL byte in database name runs code
-51056627,1511554330,2026-12-26,75,80,FTLC is a _fast_ C and C++ compiler
+51056627,1511554330,2026-12-26,81,82,FTLC is a _fast_ C and C++ compiler
 51056867,1154470875,2026-12-26,2,0,Show HN: LabWired is an open HW simulator. Design electronics in the browser
 51057655,1401753105,2026-12-26,2,0,A Wayland compositor written in Kotlin for Linux apps on Android
-51058093,1512065890,2026-12-26,100,33,Bookworm is a 3D PDF reader
+51058025,1461469760,2026-12-26,3,0,"Show HN: Airgap – Let your agent run anything, just not on your machine"
+51058093,1512065890,2026-12-26,100,35,Bookworm is a 3D PDF reader
 51058103,1504548220,2026-12-26,2,0,"Windows Programs on Apple Silicon, Faster Than Wine"
 51058269,1461522454,2026-12-26,1,0,"WinRust: Windows shell in Rust, faster and lighter"
 51058624,1465885819,2026-12-26,3,0,"Nimbra: Another Rust open-source email client. For Linux, macOS and Windows"
 51058797,1299472893,2026-12-26,5,1,"BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving"
 51059286,1402635154,2026-12-26,2,0,Veda 0.2.0 Agent Can Now Draw Mona Lisa
 51059402,1479104908,2026-12-26,1,0,Undocumented ANEBinaryPoint on the Apple Neural Engine
-51059526,1367089920,2026-12-26,243,65,Show HN: Touch screens for Home Assistant – esphome / lvgl
+51059526,1367089920,2026-12-26,248,67,Show HN: Touch screens for Home Assistant – esphome / lvgl
 51060820,1136590548,2026-12-26,1,0,Affaan-m/ECC: agent harness performance optimization system
 51061110,1508754445,2026-12-26,2,0,Show HN: ReiShI – Open-Source Autonomous RSI and Training Research Harness
 51061244,1455895233,2026-12-26,3,2,I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong
+51062125,1507780126,2026-12-26,243,158,Superintelligence 1: 72.9M SOTA frontier reasoning language model
 51062232,20773773,2026-12-26,15,0,Project Skymetal: Google is incrementally porting Bazel from Java to Rust
 51062453,132750724,2026-12-26,1,0,Build-your-own-x: Master programming by recreating your favorite technologies
 51063590,1237004640,2026-12-26,1,0,"Zerostack, the lightweight coding agent supports OpenAI subscriptions"
+51064389,1508257897,2026-12-26,1,0,Show HN: Vessel – A React framework with a native HTTP server written in Blood
 51065778,11008207,2026-12-26,2,0,Vitess restricts pull requests from external contributors
 51066402,1434500275,2026-12-26,3,0,Vantage – Open-source homelab monitoring with hardware-shaped dashboards
 51067138,104118612,2026-12-26,3,0,SSH-Audit 4.0.0
 51067945,1467195923,2026-12-26,1,0,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
-51068851,276976140,2026-12-27,20,0,Query Git with SQL
+51068851,276976140,2026-12-27,23,0,Query Git with SQL
 51068981,1091573378,2026-12-27,3,0,NextKDE: A Quickshell desktop based on KDE Plasma
+51069573,1513137666,2026-12-27,68,30,Show HN: An ESP32 Car Gauge
 51069760,1331428199,2026-12-27,2,1,How to Detect an Image with One Part Changed?
 51069843,1511970976,2026-12-27,2,0,PocketNT: Run Windows on ARM64 programs natively on Android
 51070074,1482938975,2026-12-27,3,0,Intelligence as a Resource
-51071424,1407950271,2026-12-27,18,4,OpenAI proves the non-rank part of BSD as well
-51071574,1195524359,2026-12-27,3,1,Macpow: Real-time power tree TUI for Apple Silicon
+51070233,1477929418,2026-12-27,46,18,Parrot – Find tests that pass without testing anything
+51071424,1407950271,2026-12-27,19,5,OpenAI proves the non-rank part of BSD as well
+51071574,1195524359,2026-12-27,4,1,Macpow: Real-time power tree TUI for Apple Silicon
 51071888,1503317963,2026-12-27,4,0,RatNES: A cycle-accurate formal model of the NES for speedrun lower bounds
-51072320,1407950271,2026-12-27,3,0,Full Birch and Swinnerton-Dyer Conjecture
+51072320,1407950271,2026-12-27,76,22,Full Birch and Swinnerton-Dyer Conjecture
+51073189,1512039822,2026-12-27,1,0,Wirelab: The most secure and performant HTTP server and client
+51073199,1269979515,2026-12-27,2,0,Vela Maps: An open-source Google Maps alternative for Android
+51073264,1511815706,2026-12-27,2,0,Genealogy Agent Skills
+51073376,438066095,2026-12-27,1,0,NixOS on Apple Silicon Using Asahi
+51073394,1486262537,2026-12-27,1,0,Show HN: Gemma 4 E4B at 10 tok/s on a 4GB RTX 3050 with lossless compression
+51073479,1255092568,2026-12-27,2,0,Stop managing your coding agents by hand
+51074363,1407950271,2026-12-27,5,0,OpenAl full BSD conjecture proof [pdf]
+51074592,1510448946,2026-12-27,3,1,Glassvoice: 3D anatomically accurate physical human vocal tract
+51074654,1210941785,2026-12-27,4,0,"Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed"
+51074685,43580662,2026-12-27,2,0,"Make Me a Hanzi Free, open-source Chinese character data"
+51074767,1389869226,2026-12-27,1,1,Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)
+51075759,1468373092,2026-12-27,1,0,LLM-Written Transformers for Long Algorithmic Reasoning
+51075913,1368069162,2026-12-27,1,0,Liter8: Tethered iOS27 Jailbreak for A13
+51076073,10270722,2026-12-27,1,0,Go-GitHub to be archived 31 Dec 2026
