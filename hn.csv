@@ -256,7 +256,7 @@ item,repo_id,created,points,comments,title
 51039956,542284380,2026-12-24,1,0,Bruno: A Note on AI-Generated PRs and Responsible Contributions
 51040000,1227376748,2026-12-24,32,2,Elixir workflows that survive application crashes
 51040156,1046809510,2026-12-24,2,0,"Show HN: VT Code – let it code, keep control"
-51041036,1373493776,2026-12-24,67,49,NitroUI builds native iOS and Android apps with React and TypeScript
+51041036,1373493776,2026-12-24,67,50,NitroUI builds native iOS and Android apps with React and TypeScript
 51041201,1426842914,2026-12-24,1,0,"Demolab: Skills, prompts, and scripts for Gemini model demos"
 51041502,1501212057,2026-12-24,1,2,Show HN: A sandbox to run Claude Code locally with safeguards
 51042083,965415649,2026-12-24,529,234,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
@@ -268,7 +268,7 @@ item,repo_id,created,points,comments,title
 51044122,788791942,2026-12-24,1,0,"AdalFlow compromised, credential stealer hidden in another package's README"
 51045739,1509272816,2026-12-25,1,0,Halo 2 has been decompiled
 51045865,1461522454,2026-12-25,3,0,WinRust: Windows in Rust
-51046697,1421757263,2026-12-25,110,62,ReBIOS: Get legacy BIOS back on UEFI-only systems
+51046697,1421757263,2026-12-25,120,73,ReBIOS: Get legacy BIOS back on UEFI-only systems
 51047474,1414469721,2026-12-25,2,0,Orion2 Redone
 51047638,1504068280,2026-12-25,2,0,"imsg: Pure-Rust iMessage protocol client, CLI, and protocol cookbook"
 51047784,1193079082,2026-12-25,3,1,SVT-AV2 0.1
@@ -282,14 +282,14 @@ item,repo_id,created,points,comments,title
 51051890,1489720466,2026-12-25,101,16,Show HN: Rogue – Edit open-weight language models without using a refusal vector
 51052289,357728969,2026-12-25,3,0,"Show HN: Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7"
 51052512,1287084556,2026-12-25,1,0,"Pl_mail: Self-hosted, Gmail-style mail client"
-51052680,20773773,2026-12-25,200,51,Project Skymetal: Incrementally Porting Bazel from Java to Rust
+51052680,20773773,2026-12-25,202,51,Project Skymetal: Incrementally Porting Bazel from Java to Rust
 51053113,1506733899,2026-12-25,198,66,Hy4.1 Flash
 51053511,1476825662,2026-12-25,220,159,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
 51053611,1452017008,2026-12-25,1,0,"Flowdown – Fast, Efficient Streaming Markdown for React and TUIs"
 51053886,1458230995,2026-12-25,2,0,nit: Code Review for Power Users
 51053889,1461163097,2026-12-25,3,0,CleverLang: Fast systems programming language with formal verification built-in
 51054189,133444044,2026-12-25,3,0,Fairlearn: A Python package to assess and improve fairness of ML models
-51054311,1262160206,2026-12-25,101,52,Fsend – Computer-to-computer file transfer
+51054311,1262160206,2026-12-25,102,52,Fsend – Computer-to-computer file transfer
 51054518,1273885219,2026-12-25,28,3,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
 51054631,1401308550,2026-12-25,2,0,Into the Woods: Bringing Animated Forests to Real-Time Path Tracing
 51054931,627735,2026-12-25,3,0,Adminer pre-auth RCE (CVSS 9.8): NUL byte in database name runs code
@@ -320,12 +320,12 @@ item,repo_id,created,points,comments,title
 51066402,1434500275,2026-12-26,3,0,Vantage – Open-source homelab monitoring with hardware-shaped dashboards
 51066875,1463088213,2026-12-26,3,2,Show HN: Aetheria – Wrapping QUIC in RFC 7983 WebRTC (Stun/DTLS/SRTP)
 51067138,104118612,2026-12-26,3,0,SSH-Audit 4.0.0
-51067945,1467195923,2026-12-26,27,9,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
+51067945,1467195923,2026-12-26,28,10,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
 51068851,276976140,2026-12-27,26,0,Query Git with SQL
 51068981,1091573378,2026-12-27,3,0,NextKDE: A Quickshell desktop based on KDE Plasma
 51069573,1513137666,2026-12-27,69,30,Show HN: An ESP32 Car Gauge
 51069760,1331428199,2026-12-27,2,1,How to Detect an Image with One Part Changed?
-51069843,1511970976,2026-12-27,66,19,PocketNT: Run Windows on ARM64 programs natively on Android
+51069843,1511970976,2026-12-27,68,20,PocketNT: Run Windows on ARM64 programs natively on Android
 51070074,1482938975,2026-12-27,3,0,Intelligence as a Resource
 51070233,1477929418,2026-12-27,47,18,Parrot – Find tests that pass without testing anything
 51071424,1407950271,2026-12-27,21,5,OpenAI proves the non-rank part of BSD as well
@@ -349,7 +349,7 @@ item,repo_id,created,points,comments,title
 51076073,10270722,2026-12-27,3,0,Go-GitHub to be archived 31 Dec 2026
 51077351,1510154273,2026-12-27,3,0,Show HN: Hemoglobin - A desktop web browser built from scratch in Blood
 51078083,1169269856,2026-12-27,1,0,HimitsuShell: Compile bash scripts into self contained executables
-51079151,1511863282,2026-12-27,104,60,Show HN: gpucc – An experimental fully GPU-based C compiler
+51079151,1511863282,2026-12-27,122,64,Show HN: gpucc – An experimental fully GPU-based C compiler
 51079826,1504825557,2026-12-28,2,1,"Newmodem - Rust 5G NR phone via ESP32-S3: no modem chip, no SIM card"
 51080235,1488658742,2026-12-28,2,0,Whizzler: The Fastest Rust Compiler on Earth
 51083710,1500907826,2026-12-28,4,0,I built an open-source alternative to OpenAI's Skydive
@@ -362,7 +362,7 @@ item,repo_id,created,points,comments,title
 51087392,29455529,2026-12-28,29,0,Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account
 51088117,1402635154,2026-12-28,7,2,Veda: The First AI Native Operating System Released v0.2.0
 51088695,16408992,2026-12-28,2,1,Neovim maintainers no longer accepting improvements to netrw
-51090336,1492355998,2026-12-28,948,156,Claymation with Three.js
+51090336,1492355998,2026-12-28,954,158,Claymation with Three.js
 51090585,856689379,2026-12-28,1,0,Show HN: My Auto Research Skills
 51091350,393571599,2026-12-28,1,0,Show HN: Universal Throat – 3D physical vocal tract in Rust/WASM (no vocoder)
 51092557,40997482,2026-12-28,3,0,Vim: Opening a crafted file runs OS commands despite modelinestrict and sandbox
@@ -370,35 +370,43 @@ item,repo_id,created,points,comments,title
 51092975,1461163610,2026-12-28,2,0,Freehand: An agent harness that leaves the decisions to the model
 51092997,1139177212,2026-12-28,3,0,Show HN: Still Baby Sitting your agents?
 51093831,1505156000,2026-12-28,22,2,Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive
-51093851,1515658454,2026-12-28,1125,382,Check if Claude Desktop's hidden device check ran on your computer
+51093851,1515658454,2026-12-28,1133,386,Check if Claude Desktop's hidden device check ran on your computer
 51094337,1501087791,2026-12-28,2,4,"go-ape builds a single executable for Mac, Linux, Windows & BSD + any arch!"
-51094636,1509178319,2026-12-28,150,43,"Show HN: Stem Fission, a new music source separation model"
+51094636,1509178319,2026-12-28,155,46,"Show HN: Stem Fission, a new music source separation model"
 51094709,1515525498,2026-12-28,3,0,"OpenHawk – PostHog alternative that's easier to self-host, and open source"
 51096600,703998226,2026-12-28,2,0,K23: Experimental WASM Microkernel Operating System
 51096780,606311829,2026-12-29,5,0,"Munal OS experimental OS in Rust, unikernel cooperative scheduling, WASM sandbox"
 51099297,1501970939,2026-12-29,1,0,"UnSynapsed – An offline, open-source alternative to Razer Synapse"
-51099304,1512020382,2026-12-29,96,28,32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
+51099304,1512020382,2026-12-29,98,28,32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
 51099769,1513539947,2026-12-29,3,1,Garage: A 3D repair guide for the 2005 Mazda MX-5
 51100439,1514255185,2026-12-29,3,0,A less than 1MB modern web browser written in Assembly
 51100651,1515641113,2026-12-29,2,1,Complete 1988 Morris Worm source code
 51100668,1505140005,2026-12-29,2,1,Opus 5.6 is good at making videos
 51102189,1444638204,2026-12-29,4,0,Neo98 – Windows 98 running native on Apple Silicon
 51102199,1509497585,2026-12-29,1,0,Roughly Here: Geolocation via network latency
-51102408,1486262537,2026-12-29,19,10,Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU
+51102408,1486262537,2026-12-29,22,11,Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU
 51102536,956679248,2026-12-29,1,0,Show HN: An open-source CodeRabbit alternative with self-hosting and BYOK
 51102620,851036791,2026-12-29,1,0,Ragbits wraps the agent you build in your favourite SDK
-51102981,1468552698,2026-12-29,12,25,"Show HN: CeDesk– MIT-licensed, self-hosted alternative to Freshdesk and Intercom"
+51102981,1468552698,2026-12-29,13,25,"Show HN: CeDesk– MIT-licensed, self-hosted alternative to Freshdesk and Intercom"
 51103214,1465719475,2026-12-29,2,1,Native Windows 11 on PS5
 51103716,16408992,2026-12-29,5,0,Neovim Uses Libghostty
 51103807,1501212057,2026-12-29,3,0,Show HN: Monitor your agent live and see its CPU RAM usage
 51104145,1512638699,2026-12-29,3,0,Fallout4-RT
-51104151,407272868,2026-12-29,1,1,A lightweight and fast UDP to TCP obfuscator in Rust
+51104151,407272868,2026-12-29,2,1,A lightweight and fast UDP to TCP obfuscator in Rust
 51104269,1440041279,2026-12-29,2,0,Show HN: Thencee Handoffs – Share agent sessions with teammates or other agents
-51104448,645052090,2026-12-29,2,0,SectorC: A C Compiler that fits in the 512 byte boot sector
+51104448,645052090,2026-12-29,2,1,SectorC: A C Compiler that fits in the 512 byte boot sector
 51105394,1473796068,2026-12-29,2,0,Contract-First Adversarial Engineering (CFAE)
 51105804,1437746089,2026-12-29,2,0,StrixFold – Run DeepSeek-v4.1-Flash on Two AMD Strix Halo Mini PCs
 51105902,1460241202,2026-12-29,3,1,"Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)"
 51105905,1512060365,2026-12-29,4,0,A Valve Steam Client for Nintendo Switch 2
-51106490,676934005,2026-12-29,34,4,Niri window manager v26.12 released
+51106490,676934005,2026-12-29,42,5,Niri window manager v26.12 released
 51107265,1515770212,2026-12-29,3,0,Tinytranslate – 45 MiB text translation model supporting 82 languages
 51107909,76064827,2026-12-29,2,0,Mailcow: SOGo flaw exposes every mailbox without a login; exploited
+51112094,1511791677,2026-12-29,1,2,"A JavaScript engine: V8, rewritten in Blood"
+51112880,1451288212,2026-12-30,2,0,TinyASR
+51113285,36502,2026-12-30,2,0,gitdatamodel(7)
+51113662,41881900,2026-12-30,1,0,Get More Screen Real Estate for Code in VS Code
+51113674,759567420,2026-12-30,11,2,X sends cease and desist to open-source project XActions
+51114328,849406496,2026-12-30,2,1,Show HN: Fincept – open-source finance terminal operated by AI agents
+51114773,43425480,2026-12-30,1,0,"Curated list of insanely libraries, packages and resources for Quants"
+51115574,1132420185,2026-12-30,1,0,"Rootshell: A free, Metal-accelerated terminal emulator for Apple platforms"
