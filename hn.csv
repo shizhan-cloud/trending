@@ -269,7 +269,7 @@ item,repo_id,created,points,comments,title
 51044122,788791942,2026-12-24,1,0,"AdalFlow compromised, credential stealer hidden in another package's README"
 51045739,1509272816,2026-12-25,1,0,Halo 2 has been decompiled
 51045865,1461522454,2026-12-25,3,0,WinRust: Windows in Rust
-51046697,1421757263,2026-12-25,137,85,ReBIOS: Get legacy BIOS back on UEFI-only systems
+51046697,1421757263,2026-12-25,137,86,ReBIOS: Get legacy BIOS back on UEFI-only systems
 51047474,1414469721,2026-12-25,2,0,Orion2 Redone
 51047638,1504068280,2026-12-25,2,0,"imsg: Pure-Rust iMessage protocol client, CLI, and protocol cookbook"
 51047784,1193079082,2026-12-25,3,1,SVT-AV2 0.1
@@ -290,7 +290,7 @@ item,repo_id,created,points,comments,title
 51053886,1458230995,2026-12-25,2,0,nit: Code Review for Power Users
 51053889,1461163097,2026-12-25,3,0,CleverLang: Fast systems programming language with formal verification built-in
 51054189,133444044,2026-12-25,3,0,Fairlearn: A Python package to assess and improve fairness of ML models
-51054311,1262160206,2026-12-25,102,57,Fsend – Computer-to-computer file transfer
+51054311,1262160206,2026-12-25,102,58,Fsend – Computer-to-computer file transfer
 51054518,1273885219,2026-12-25,28,3,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
 51054631,1401308550,2026-12-25,2,0,Into the Woods: Bringing Animated Forests to Real-Time Path Tracing
 51054931,627735,2026-12-25,3,0,Adminer pre-auth RCE (CVSS 9.8): NUL byte in database name runs code
@@ -312,6 +312,7 @@ item,repo_id,created,points,comments,title
 51061103,1502967748,2026-12-26,2,0,Bullet 4: CUDA/C++ physics and robotics simulator
 51061110,1508754445,2026-12-26,2,0,Show HN: ReiShI – Open-Source Autonomous RSI and Training Research Harness
 51061244,1455895233,2026-12-26,3,2,I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong
+51061624,1511708008,2026-12-26,7,2,Show HN: Lodge – Open-source alternative to Palantir Foundry
 51062125,1507780126,2026-12-26,254,161,Superintelligence 1: 72.9M SOTA frontier reasoning language model
 51062232,20773773,2026-12-26,15,0,Project Skymetal: Google is incrementally porting Bazel from Java to Rust
 51062453,132750724,2026-12-26,1,0,Build-your-own-x: Master programming by recreating your favorite technologies
@@ -328,12 +329,12 @@ item,repo_id,created,points,comments,title
 51069760,1331428199,2026-12-27,2,1,How to Detect an Image with One Part Changed?
 51069843,1511970976,2026-12-27,72,21,PocketNT: Run Windows on ARM64 programs natively on Android
 51070074,1482938975,2026-12-27,3,0,Intelligence as a Resource
-51070233,1477929418,2026-12-27,47,18,Parrot – Find tests that pass without testing anything
+51070233,1477929418,2026-12-27,47,19,Parrot – Find tests that pass without testing anything
 51071424,1407950271,2026-12-27,21,5,OpenAI proves the non-rank part of BSD as well
 51071574,1195524359,2026-12-27,4,1,Macpow: Real-time power tree TUI for Apple Silicon
 51071888,1503317963,2026-12-27,5,0,RatNES: A cycle-accurate formal model of the NES for speedrun lower bounds
 51071911,1512616934,2026-12-27,1,0,Bloodwright: Low-RAM browser automation with diff-only ARIA CLI and MCP
-51072320,1407950271,2026-12-27,107,28,Full Birch and Swinnerton-Dyer Conjecture
+51072320,1407950271,2026-12-27,108,28,Full Birch and Swinnerton-Dyer Conjecture
 51073189,1512039822,2026-12-27,2,0,Wirelab: The most secure and performant HTTP server and client
 51073199,1269979515,2026-12-27,2,1,Vela Maps: An open-source Google Maps alternative for Android
 51073264,1511815706,2026-12-27,2,0,Genealogy Agent Skills
@@ -350,7 +351,7 @@ item,repo_id,created,points,comments,title
 51076073,10270722,2026-12-27,3,0,Go-GitHub to be archived 31 Dec 2026
 51077351,1510154273,2026-12-27,3,0,Show HN: Hemoglobin - A desktop web browser built from scratch in Blood
 51078083,1169269856,2026-12-27,1,0,HimitsuShell: Compile bash scripts into self contained executables
-51079151,1511863282,2026-12-27,139,71,Show HN: gpucc – An experimental fully GPU-based C compiler
+51079151,1511863282,2026-12-27,140,71,Show HN: gpucc – An experimental fully GPU-based C compiler
 51079826,1504825557,2026-12-28,2,1,"Newmodem - Rust 5G NR phone via ESP32-S3: no modem chip, no SIM card"
 51080235,1488658742,2026-12-28,2,0,Whizzler: The Fastest Rust Compiler on Earth
 51083710,1500907826,2026-12-28,4,0,I built an open-source alternative to OpenAI's Skydive
@@ -363,7 +364,7 @@ item,repo_id,created,points,comments,title
 51087392,29455529,2026-12-28,29,0,Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account
 51088117,1402635154,2026-12-28,7,2,Veda: The First AI Native Operating System Released v0.2.0
 51088695,16408992,2026-12-28,2,1,Neovim maintainers no longer accepting improvements to netrw
-51090336,1492355998,2026-12-28,964,160,Claymation with Three.js
+51090336,1492355998,2026-12-28,964,161,Claymation with Three.js
 51090585,856689379,2026-12-28,1,0,Show HN: My Auto Research Skills
 51091350,393571599,2026-12-28,1,0,Show HN: Universal Throat – 3D physical vocal tract in Rust/WASM (no vocoder)
 51092429,1497011203,2026-12-28,3,0,Show HN: An Open Radio for all ESP-32
@@ -372,7 +373,7 @@ item,repo_id,created,points,comments,title
 51092975,1461163610,2026-12-28,2,0,Freehand: An agent harness that leaves the decisions to the model
 51092997,1139177212,2026-12-28,3,0,Show HN: Still Baby Sitting your agents?
 51093831,1505156000,2026-12-28,23,2,Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive
-51093851,1515658454,2026-12-28,1156,395,Check if Claude Desktop's hidden device check ran on your computer
+51093851,1515658454,2026-12-28,1156,396,Check if Claude Desktop's hidden device check ran on your computer
 51094337,1501087791,2026-12-28,2,4,"go-ape builds a single executable for Mac, Linux, Windows & BSD + any arch!"
 51094636,1509178319,2026-12-28,158,51,"Show HN: Stem Fission, a new music source separation model"
 51094709,1515525498,2026-12-28,3,0,"OpenHawk – PostHog alternative that's easier to self-host, and open source"
@@ -381,6 +382,7 @@ item,repo_id,created,points,comments,title
 51099297,1501970939,2026-12-29,1,0,"UnSynapsed – An offline, open-source alternative to Razer Synapse"
 51099304,1512020382,2026-12-29,104,30,32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
 51099626,1516087659,2026-12-29,1,0,Show HN: Orbitscale – Run multiple AOFs on your infra before the attackers do
+51099731,1465063293,2026-12-29,8,1,"Show HN: Open Marketing Agency – Autonomous SEO, Social, UGC, Launches on Hermes"
 51099769,1513539947,2026-12-29,3,1,Garage: A 3D repair guide for the 2005 Mazda MX-5
 51100439,1514255185,2026-12-29,3,0,A less than 1MB modern web browser written in Assembly
 51100651,1515641113,2026-12-29,2,1,Complete 1988 Morris Worm source code
@@ -399,7 +401,7 @@ item,repo_id,created,points,comments,title
 51104151,407272868,2026-12-29,34,2,A lightweight and fast UDP to TCP obfuscator in Rust
 51104266,1513518097,2026-12-29,252,91,"Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
 51104269,1440041279,2026-12-29,2,0,Show HN: Thencee Handoffs – Share agent sessions with teammates or other agents
-51104448,645052090,2026-12-29,105,9,SectorC: A C Compiler that fits in the 512 byte boot sector
+51104448,645052090,2026-12-29,106,9,SectorC: A C Compiler that fits in the 512 byte boot sector
 51105296,1516088531,2026-12-29,8,4,"Show HN: Spillover, an app for music source separation based on Stem Fission"
 51105330,1510168906,2026-12-29,599,166,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
 51105394,1473796068,2026-12-29,2,0,Contract-First Adversarial Engineering (CFAE)
@@ -416,13 +418,14 @@ item,repo_id,created,points,comments,title
 51112966,1475990973,2026-12-30,5,0,Show HN: Didakt – Search papers and read PDFs in your terminal
 51113285,36502,2026-12-30,2,0,gitdatamodel(7)
 51113662,41881900,2026-12-30,1,0,Get More Screen Real Estate for Code in VS Code
-51113674,759567420,2026-12-30,33,7,X sends cease and desist to open-source project XActions
+51113674,759567420,2026-12-30,34,7,X sends cease and desist to open-source project XActions
 51114328,849406496,2026-12-30,3,2,Show HN: Fincept – open-source finance terminal operated by AI agents
 51114773,43425480,2026-12-30,1,0,"Curated list of insanely libraries, packages and resources for Quants"
 51115574,1132420185,2026-12-30,2,0,"Rootshell: A free, Metal-accelerated terminal emulator for Apple platforms"
 51115716,51769689,2026-12-30,4,2,"""Feel free to send a PR"" – Refined GitHub closed mine and blocked me"
 51116324,1409246014,2026-12-30,2,0,Solidcraft: User config files altered without permission
 51116653,1514555336,2026-12-30,2,0,Clangwerk: Ultrafast Compiling for Clang
+51118139,1510488205,2026-12-30,2,0,"Solstice: A System/38, AS/400 CISC, and RISC emulator"
 51118657,1404192386,2026-12-30,1,0,Show HN: OpenCardboard – Open-source video editor you control by chat
 51118937,1510949769,2026-12-30,5,0,LSW: Linux Subsystem for Windows
 51119865,1513092248,2026-12-30,2,1,Second Seat: two people on one Windows 11 PC
@@ -436,17 +439,32 @@ item,repo_id,created,points,comments,title
 51123956,1288325627,2026-12-30,3,0,Show HN: Run 5x as many Claude Code sessions as you currently do
 51124220,1512773436,2026-12-30,2,1,Chrono Trigger: bit-exact decompilation
 51125252,1489138749,2026-12-30,2,1,"Tern – a neoterminal workspace (MIT, Rust)"
+51125333,1503679708,2026-12-30,4,0,A Proof System for Go
+51125450,1518510264,2026-12-30,2,1,"kakko: The world's fastest, memory-safe, blazingly fast C compiler"
 51125478,1189671154,2026-12-30,2,1,GNM: Google's Parametric Human Models
 51126790,71056775,2026-12-31,3,1,"Domains, persistent windows in kitty without a multiplexer"
 51127715,1444638204,2026-12-31,2,0,Neo98: Windows 98 programs and games on your Apple Silicon Mac and on Linux
 51128371,1516460425,2026-12-31,1,0,Tiny fast kernel for cloud computers
+51128744,1510488205,2026-12-31,3,1,A simulator of IBM's midrange machines
 51128948,1340862985,2026-12-31,6,0,Espix: A small Unix-like operating system for the ESP32
 51129535,725205304,2026-12-31,3,0,Run and train LLMs and diffusion models locally
+51129845,1517050653,2026-12-31,206,39,"Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP"
+51130170,1519002046,2026-12-31,1338,2,Claude Sift Beacon Evidence
 51130214,1517592779,2026-12-31,2,0,Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training
 51131211,1514856878,2026-12-31,1,0,WinDroid – Run unmodified Windows 10 Mobile natively on Android
 51132029,812044182,2026-12-31,2,0,MCP Toolbox for Databases
+51132071,1514526750,2026-12-31,2,0,CitroGX: Native PICA200 Graphics for GameCube and Wii Ports on Nintendo 3DS
 51132596,1451288212,2026-12-31,3,0,"Telegram's TinyASR – Speech recognition in 75 languages, 38 MB per model"
-51133356,50497794,2026-12-31,1,0,Show HN: TFC 3.27.01
+51133356,50497794,2026-12-31,2,0,Show HN: TFC 3.27.01
 51133367,1013641879,2026-12-31,3,0,Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE
 51133763,428422859,2026-12-31,4,2,Nvidia VA-API driver adds zero-copy decoding without CUDA
+51134890,1519002046,2026-12-31,586,531,Claude Sift Beacon Evidence
 51135095,1087058511,2026-12-31,1,0,Neru
+51136831,1510488205,2026-12-31,2,0,"Solstice-project/solstice: A System/38, CISC, and RISC AS/400 emulator"
+51139176,1137883254,2026-12-31,2,0,Awesome Agent Orchestrators
+51139571,20820114,2026-12-31,2,0,What's New in Got Your Back (GYB) v2?
+51139752,1407950271,2026-12-31,6,0,"OpenAI releases math papers on cosmic censorship, Navier-Stokes blowup and more"
+51140041,1407950271,2026-12-31,3,1,Robust blowup in unforced 3D Navier–Stokes [pdf]
+51140109,1407950271,2026-12-31,2,1,Black hole formation and the concealment of vacuum singularities [pdf]
+51140153,1407950271,2026-12-31,3,3,The Arithmetic Tensor Curve
+51140343,1407950271,2026-12-31,3,0,"OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity"
