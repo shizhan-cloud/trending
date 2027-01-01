@@ -285,7 +285,7 @@ item,repo_id,created,points,comments,title
 51052512,1287084556,2026-12-25,1,0,"Pl_mail: Self-hosted, Gmail-style mail client"
 51052680,20773773,2026-12-25,203,52,Project Skymetal: Incrementally Porting Bazel from Java to Rust
 51053113,1506733899,2026-12-25,198,66,Hy4.1 Flash
-51053511,1476825662,2026-12-25,220,159,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+51053511,1476825662,2026-12-25,221,159,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
 51053611,1452017008,2026-12-25,1,0,"Flowdown – Fast, Efficient Streaming Markdown for React and TUIs"
 51053886,1458230995,2026-12-25,2,0,nit: Code Review for Power Users
 51053889,1461163097,2026-12-25,3,0,CleverLang: Fast systems programming language with formal verification built-in
@@ -355,7 +355,7 @@ item,repo_id,created,points,comments,title
 51079826,1504825557,2026-12-28,2,1,"Newmodem - Rust 5G NR phone via ESP32-S3: no modem chip, no SIM card"
 51080235,1488658742,2026-12-28,2,0,Whizzler: The Fastest Rust Compiler on Earth
 51083710,1500907826,2026-12-28,4,0,I built an open-source alternative to OpenAI's Skydive
-51083774,1514555336,2026-12-28,7,1,Show HN: Clangwerk – Ultrafast compiling patch for Clang
+51083774,1514555336,2026-12-28,8,1,Show HN: Clangwerk – Ultrafast compiling patch for Clang
 51084984,1481509577,2026-12-28,2,0,"Virtualized geometry for WebGPU, streamed from static HTTP hosting"
 51086257,643647588,2026-12-28,2,0,AeroSpace is an i3-like tiling window manager for macOS
 51086938,1454260557,2026-12-28,1,0,Show HN: Flimsy – Local-first visual UI studio for React/Tailwind with AST sync
@@ -373,12 +373,12 @@ item,repo_id,created,points,comments,title
 51092975,1461163610,2026-12-28,2,0,Freehand: An agent harness that leaves the decisions to the model
 51092997,1139177212,2026-12-28,3,0,Show HN: Still Baby Sitting your agents?
 51093831,1505156000,2026-12-28,23,2,Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive
-51093851,1515658454,2026-12-28,1156,396,Check if Claude Desktop's hidden device check ran on your computer
+51093851,1515658454,2026-12-28,1159,396,Check if Claude Desktop's hidden device check ran on your computer
 51094337,1501087791,2026-12-28,2,4,"go-ape builds a single executable for Mac, Linux, Windows & BSD + any arch!"
 51094636,1509178319,2026-12-28,158,52,"Show HN: Stem Fission, a new music source separation model"
 51094709,1515525498,2026-12-28,3,0,"OpenHawk – PostHog alternative that's easier to self-host, and open source"
-51096600,703998226,2026-12-28,2,0,K23: Experimental WASM Microkernel Operating System
-51096780,606311829,2026-12-29,5,0,"Munal OS experimental OS in Rust, unikernel cooperative scheduling, WASM sandbox"
+51096600,703998226,2026-12-28,3,0,K23: Experimental WASM Microkernel Operating System
+51096780,606311829,2026-12-29,6,0,"Munal OS experimental OS in Rust, unikernel cooperative scheduling, WASM sandbox"
 51099297,1501970939,2026-12-29,1,0,"UnSynapsed – An offline, open-source alternative to Razer Synapse"
 51099304,1512020382,2026-12-29,104,30,32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta
 51099626,1516087659,2026-12-29,1,0,Show HN: Orbitscale – Run multiple AOFs on your infra before the attackers do
@@ -403,7 +403,7 @@ item,repo_id,created,points,comments,title
 51104269,1440041279,2026-12-29,2,0,Show HN: Thencee Handoffs – Share agent sessions with teammates or other agents
 51104448,645052090,2026-12-29,106,9,SectorC: A C Compiler that fits in the 512 byte boot sector
 51105296,1516088531,2026-12-29,8,4,"Show HN: Spillover, an app for music source separation based on Stem Fission"
-51105330,1510168906,2026-12-29,602,166,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
+51105330,1510168906,2026-12-29,603,168,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s"
 51105394,1473796068,2026-12-29,2,0,Contract-First Adversarial Engineering (CFAE)
 51105804,1437746089,2026-12-29,2,0,StrixFold – Run DeepSeek-v4.1-Flash on Two AMD Strix Halo Mini PCs
 51105902,1460241202,2026-12-29,3,1,"Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)"
@@ -415,7 +415,7 @@ item,repo_id,created,points,comments,title
 51111857,1513235532,2026-12-29,12,0,Rust with Fast Iteration
 51112094,1511791677,2026-12-29,1,3,"A JavaScript engine: V8, rewritten in Blood"
 51112880,1451288212,2026-12-30,3,0,TinyASR
-51112966,1475990973,2026-12-30,5,0,Show HN: Didakt – Search papers and read PDFs in your terminal
+51112966,1475990973,2026-12-30,7,0,Show HN: Didakt – Search papers and read PDFs in your terminal
 51113285,36502,2026-12-30,2,0,gitdatamodel(7)
 51113662,41881900,2026-12-30,1,0,Get More Screen Real Estate for Code in VS Code
 51113674,759567420,2026-12-30,34,7,X sends cease and desist to open-source project XActions
@@ -424,7 +424,7 @@ item,repo_id,created,points,comments,title
 51115574,1132420185,2026-12-30,2,0,"Rootshell: A free, Metal-accelerated terminal emulator for Apple platforms"
 51115716,51769689,2026-12-30,4,2,"""Feel free to send a PR"" – Refined GitHub closed mine and blocked me"
 51116324,1409246014,2026-12-30,2,0,Solidcraft: User config files altered without permission
-51116653,1514555336,2026-12-30,2,0,Clangwerk: Ultrafast Compiling for Clang
+51116653,1514555336,2026-12-30,3,0,Clangwerk: Ultrafast Compiling for Clang
 51118139,1510488205,2026-12-30,2,0,"Solstice: A System/38, AS/400 CISC, and RISC emulator"
 51118657,1404192386,2026-12-30,1,0,Show HN: OpenCardboard – Open-source video editor you control by chat
 51118937,1510949769,2026-12-30,5,0,LSW: Linux Subsystem for Windows
@@ -446,11 +446,11 @@ item,repo_id,created,points,comments,title
 51127715,1444638204,2026-12-31,2,0,Neo98: Windows 98 programs and games on your Apple Silicon Mac and on Linux
 51128371,1516460425,2026-12-31,1,0,Tiny fast kernel for cloud computers
 51128744,1510488205,2026-12-31,3,1,A simulator of IBM's midrange machines
-51128948,1340862985,2026-12-31,39,7,Espix: A small Unix-like operating system for the ESP32
+51128948,1340862985,2026-12-31,130,27,Espix: A small Unix-like operating system for the ESP32
 51129535,725205304,2026-12-31,3,0,Run and train LLMs and diffusion models locally
-51129845,1517050653,2026-12-31,210,41,"Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP"
-51130170,1519002046,2026-12-31,1352,2,Claude Sift Beacon Evidence
-51130214,1517592779,2026-12-31,2,0,Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training
+51129845,1517050653,2026-12-31,221,43,"Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP"
+51130170,1519002046,2026-12-31,1360,2,Claude Sift Beacon Evidence
+51130214,1517592779,2026-12-31,3,0,Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training
 51131211,1514856878,2026-12-31,1,0,WinDroid – Run unmodified Windows 10 Mobile natively on Android
 51132029,812044182,2026-12-31,2,0,MCP Toolbox for Databases
 51132071,1514526750,2026-12-31,2,0,CitroGX: Native PICA200 Graphics for GameCube and Wii Ports on Nintendo 3DS
@@ -458,23 +458,37 @@ item,repo_id,created,points,comments,title
 51133356,50497794,2026-12-31,2,0,Show HN: TFC 3.27.01
 51133367,1013641879,2026-12-31,3,0,Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE
 51133763,428422859,2026-12-31,4,2,Nvidia VA-API driver adds zero-copy decoding without CUDA
-51134890,1519002046,2026-12-31,853,602,Claude Sift Beacon Evidence
+51134890,1519002046,2026-12-31,945,616,Claude Sift Beacon Evidence
 51135095,1087058511,2026-12-31,1,0,Neru
 51136831,1510488205,2026-12-31,3,0,"Solstice-project/solstice: A System/38, CISC, and RISC AS/400 emulator"
-51139176,1137883254,2026-12-31,3,0,Awesome Agent Orchestrators
+51139176,1137883254,2026-12-31,4,0,Awesome Agent Orchestrators
 51139571,20820114,2026-12-31,4,0,What's New in Got Your Back (GYB) v2?
-51139752,1407950271,2026-12-31,9,0,"OpenAI releases math papers on cosmic censorship, Navier-Stokes blowup and more"
-51140041,1407950271,2026-12-31,3,1,Robust blowup in unforced 3D Navier–Stokes [pdf]
-51140109,1407950271,2026-12-31,3,1,Black hole formation and the concealment of vacuum singularities [pdf]
-51140153,1407950271,2026-12-31,5,3,The Arithmetic Tensor Curve
-51140343,1407950271,2026-12-31,4,0,"OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity"
-51140906,1407950271,2027-01-01,2,0,Failure of weak and strong cosmic censorship in vacuum
-51141560,1407950271,2027-01-01,5,0,Failure of weak and strong cosmic censorship in vacuum
+51139752,1407950271,2026-12-31,15,0,"OpenAI releases math papers on cosmic censorship, Navier-Stokes blowup and more"
+51140041,1407950271,2026-12-31,5,1,Robust blowup in unforced 3D Navier–Stokes [pdf]
+51140109,1407950271,2026-12-31,4,1,Black hole formation and the concealment of vacuum singularities [pdf]
+51140153,1407950271,2026-12-31,7,3,The Arithmetic Tensor Curve
+51140343,1407950271,2026-12-31,5,0,"OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity"
+51140906,1407950271,2027-01-01,3,0,Failure of weak and strong cosmic censorship in vacuum
+51141560,1407950271,2027-01-01,6,0,Failure of weak and strong cosmic censorship in vacuum
 51141572,831077841,2027-01-01,10,0,Database-Backed Durable Python Workflows
 51142317,184166340,2027-01-01,4,1,Basis Universal v3.0.0
 51142541,33614304,2027-01-01,7,0,The Fuck
 51143064,1502519581,2027-01-01,1,0,ZeroKit: Direct-to-Metal UI for Apple platforms in the agentic era
-51143096,1407990784,2027-01-01,7,2,1989 letter and EGA sprites found in unallocated sectors of Prince of Persia
-51143124,1407950271,2027-01-01,1,1,Failure of weak and strong cosmic censorship in vacuum [pdf]
+51143096,1407990784,2027-01-01,29,8,1989 letter and EGA sprites found in unallocated sectors of Prince of Persia
+51143124,1407950271,2027-01-01,5,1,Failure of weak and strong cosmic censorship in vacuum [pdf]
 51143820,1407950271,2027-01-01,2,0,The Arithmetic Tensor Curve
-51143884,965415649,2027-01-01,3,1,Codex Desktop sends raw Git diffs to analytics with analytics disabled
+51143884,965415649,2027-01-01,958,2,Codex Desktop sends raw Git diffs to analytics with analytics disabled
+51144247,1490508481,2027-01-01,1,0,Open Factory Spec
+51145603,1407950271,2027-01-01,9,1,OpenAI claims to have disproved weak and strong cosmic censorship
+51147322,1413350549,2027-01-01,1,0,Zebkit 0.9.0 – Embeddable Chromium 157 library (Apache-2.0)
+51147654,1500991592,2027-01-01,1,0,Show HN: Temperature Range Card* for Home Assistant
+51148294,1491852487,2027-01-01,1,0,How HN: Judge-checker – Check if your LLM judge agrees with humans
+51148349,1302772150,2027-01-01,1,1,Git-back end E2EE Markdown note-taking app – made with Kotlin Multiplatform
+51148399,1478090271,2027-01-01,1,0,"melon: Chromium, MV2 and MV3 Extensions, Claude and Codex Agents"
+51148442,1255180606,2027-01-01,1,0,"Odysseus Private, optimized, fast AI on your own computer"
+51148691,1513759930,2027-01-01,4,0,"A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust"
+51148908,23594485,2027-01-01,24,13,A list of disposable email domains
+51148921,1258962324,2027-01-01,2,0,"Agentlas OS Build, share, staff agents from the code assistant you use"
+51149457,246220204,2027-01-01,1,0,Show HN: A P2P video call with no back end: just static files
+51149483,1122859216,2027-01-01,2,0,Show HN: A workflow-agnostic software factory factory
+51150031,1507051990,2027-01-01,1,0,Rattle Foundation
