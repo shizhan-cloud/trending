@@ -327,7 +327,7 @@ item,repo_id,created,points,comments,title
 51068981,1091573378,2026-12-27,3,0,NextKDE: A Quickshell desktop based on KDE Plasma
 51069573,1513137666,2026-12-27,69,30,Show HN: An ESP32 Car Gauge
 51069760,1331428199,2026-12-27,2,1,How to Detect an Image with One Part Changed?
-51069843,1511970976,2026-12-27,72,21,PocketNT: Run Windows on ARM64 programs natively on Android
+51069843,1511970976,2026-12-27,72,22,PocketNT: Run Windows on ARM64 programs natively on Android
 51070074,1482938975,2026-12-27,3,0,Intelligence as a Resource
 51070233,1477929418,2026-12-27,47,19,Parrot – Find tests that pass without testing anything
 51071424,1407950271,2026-12-27,21,5,OpenAI proves the non-rank part of BSD as well
@@ -351,7 +351,7 @@ item,repo_id,created,points,comments,title
 51076073,10270722,2026-12-27,3,0,Go-GitHub to be archived 31 Dec 2026
 51077351,1510154273,2026-12-27,3,0,Show HN: Hemoglobin - A desktop web browser built from scratch in Blood
 51078083,1169269856,2026-12-27,1,0,HimitsuShell: Compile bash scripts into self contained executables
-51079151,1511863282,2026-12-27,140,71,Show HN: gpucc – An experimental fully GPU-based C compiler
+51079151,1511863282,2026-12-27,141,71,Show HN: gpucc – An experimental fully GPU-based C compiler
 51079826,1504825557,2026-12-28,2,1,"Newmodem - Rust 5G NR phone via ESP32-S3: no modem chip, no SIM card"
 51080235,1488658742,2026-12-28,2,0,Whizzler: The Fastest Rust Compiler on Earth
 51083710,1500907826,2026-12-28,4,0,I built an open-source alternative to OpenAI's Skydive
@@ -368,14 +368,14 @@ item,repo_id,created,points,comments,title
 51090585,856689379,2026-12-28,1,0,Show HN: My Auto Research Skills
 51091350,393571599,2026-12-28,1,0,Show HN: Universal Throat – 3D physical vocal tract in Rust/WASM (no vocoder)
 51092429,1497011203,2026-12-28,3,0,Show HN: An Open Radio for all ESP-32
-51092557,40997482,2026-12-28,3,0,Vim: Opening a crafted file runs OS commands despite modelinestrict and sandbox
+51092557,40997482,2026-12-28,65,13,"Vim flaw allows Linux, macOS command execution when opening files"
 51092751,1501725411,2026-12-28,1,0,Mobile Runner
 51092975,1461163610,2026-12-28,2,0,Freehand: An agent harness that leaves the decisions to the model
 51092997,1139177212,2026-12-28,3,0,Show HN: Still Baby Sitting your agents?
 51093831,1505156000,2026-12-28,23,2,Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive
-51093851,1515658454,2026-12-28,1159,396,Check if Claude Desktop's hidden device check ran on your computer
+51093851,1515658454,2026-12-28,1160,396,Check if Claude Desktop's hidden device check ran on your computer
 51094337,1501087791,2026-12-28,2,4,"go-ape builds a single executable for Mac, Linux, Windows & BSD + any arch!"
-51094636,1509178319,2026-12-28,158,52,"Show HN: Stem Fission, a new music source separation model"
+51094636,1509178319,2026-12-28,159,52,"Show HN: Stem Fission, a new music source separation model"
 51094709,1515525498,2026-12-28,3,0,"OpenHawk – PostHog alternative that's easier to self-host, and open source"
 51096600,703998226,2026-12-28,3,0,K23: Experimental WASM Microkernel Operating System
 51096780,606311829,2026-12-29,6,0,"Munal OS experimental OS in Rust, unikernel cooperative scheduling, WASM sandbox"
@@ -388,6 +388,7 @@ item,repo_id,created,points,comments,title
 51100651,1515641113,2026-12-29,2,1,Complete 1988 Morris Worm source code
 51100668,1505140005,2026-12-29,2,1,Opus 5.6 is good at making videos
 51101971,1513956739,2026-12-29,1,0,"Show HN: Nimblechonk-Mistral 5 Nano, lossless 150/3k TPS d/p, 5070 Ti, 32GB RAM"
+51102001,1515127558,2026-12-29,1,0,Cloudy – A 554 KB macOS menu bar monitor for Cloudflare Workers
 51102189,1444638204,2026-12-29,4,0,Neo98 – Windows 98 running native on Apple Silicon
 51102199,1509497585,2026-12-29,1,0,Roughly Here: Geolocation via network latency
 51102408,1486262537,2026-12-29,28,13,Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU
@@ -399,7 +400,7 @@ item,repo_id,created,points,comments,title
 51103807,1501212057,2026-12-29,3,0,Show HN: Monitor your agent live and see its CPU RAM usage
 51104145,1512638699,2026-12-29,3,0,Fallout4-RT
 51104151,407272868,2026-12-29,34,2,A lightweight and fast UDP to TCP obfuscator in Rust
-51104266,1513518097,2026-12-29,254,91,"Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
+51104266,1513518097,2026-12-29,255,92,"Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model"
 51104269,1440041279,2026-12-29,2,0,Show HN: Thencee Handoffs – Share agent sessions with teammates or other agents
 51104448,645052090,2026-12-29,106,9,SectorC: A C Compiler that fits in the 512 byte boot sector
 51105296,1516088531,2026-12-29,8,4,"Show HN: Spillover, an app for music source separation based on Stem Fission"
@@ -408,7 +409,7 @@ item,repo_id,created,points,comments,title
 51105804,1437746089,2026-12-29,2,0,StrixFold – Run DeepSeek-v4.1-Flash on Two AMD Strix Halo Mini PCs
 51105902,1460241202,2026-12-29,3,1,"Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)"
 51105905,1512060365,2026-12-29,4,0,A Valve Steam Client for Nintendo Switch 2
-51106490,676934005,2026-12-29,56,5,Niri window manager v26.12 released
+51106490,676934005,2026-12-29,57,5,Niri window manager v26.12 released
 51107070,1516948488,2026-12-29,165,23,The First Collisions for MD5 + SHA-1 and MD5 + SHA-0
 51107265,1515770212,2026-12-29,5,0,Tinytranslate – 45 MiB text translation model supporting 82 languages
 51107909,76064827,2026-12-29,2,0,Mailcow: SOGo flaw exposes every mailbox without a login; exploited
@@ -418,7 +419,7 @@ item,repo_id,created,points,comments,title
 51112966,1475990973,2026-12-30,7,0,Show HN: Didakt – Search papers and read PDFs in your terminal
 51113285,36502,2026-12-30,2,0,gitdatamodel(7)
 51113662,41881900,2026-12-30,1,0,Get More Screen Real Estate for Code in VS Code
-51113674,759567420,2026-12-30,34,7,X sends cease and desist to open-source project XActions
+51113674,759567420,2026-12-30,35,7,X sends cease and desist to open-source project XActions
 51114328,849406496,2026-12-30,3,2,Show HN: Fincept – open-source finance terminal operated by AI agents
 51114773,43425480,2026-12-30,1,0,"Curated list of insanely libraries, packages and resources for Quants"
 51115574,1132420185,2026-12-30,2,0,"Rootshell: A free, Metal-accelerated terminal emulator for Apple platforms"
@@ -430,26 +431,30 @@ item,repo_id,created,points,comments,title
 51118937,1510949769,2026-12-30,5,0,LSW: Linux Subsystem for Windows
 51119865,1513092248,2026-12-30,2,1,Second Seat: two people on one Windows 11 PC
 51120177,184166340,2026-12-30,2,0,Basisu 3.0
+51120846,1518226639,2026-12-30,3,1,"Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling"
 51120859,1492442390,2026-12-30,1,0,API World Bench and AWM Harness (Godot 4 and Sam 3) for Physical Video
 51121484,266877886,2026-12-30,10,1,Rsync –sparse –append punches a hole at the start of the destination file
 51122729,105627846,2026-12-30,14,0,ReactOS introduces hardware resource assignment through arbiters
 51122764,16267,2026-12-30,1,1,Icarus Verilog: Add support for virtual interface variables
 51123027,1512183563,2026-12-30,5,1,Show HN: Build your own hacking lab on Ubuntu instead of Kali
 51123407,1516957832,2026-12-30,1,0,Spool: Messaging for AI agent swarms in Rust and Python
+51123786,1477098242,2026-12-30,23,2,Show HN: I indexed 200k UI components so Claude stops building its own
 51123956,1288325627,2026-12-30,3,0,Show HN: Run 5x as many Claude Code sessions as you currently do
 51124220,1512773436,2026-12-30,2,1,Chrono Trigger: bit-exact decompilation
+51124662,1516026302,2026-12-30,1,0,Awesome-Blood: Anomaly's new programming language
 51125252,1489138749,2026-12-30,2,1,"Tern – a neoterminal workspace (MIT, Rust)"
 51125333,1503679708,2026-12-30,4,0,A Proof System for Go
 51125450,1518510264,2026-12-30,2,1,"kakko: The world's fastest, memory-safe, blazingly fast C compiler"
 51125478,1189671154,2026-12-30,2,1,GNM: Google's Parametric Human Models
 51126790,71056775,2026-12-31,3,1,"Domains, persistent windows in kitty without a multiplexer"
 51127715,1444638204,2026-12-31,2,0,Neo98: Windows 98 programs and games on your Apple Silicon Mac and on Linux
+51128185,1510856492,2026-12-31,3,0,BloodJS
 51128371,1516460425,2026-12-31,1,0,Tiny fast kernel for cloud computers
 51128744,1510488205,2026-12-31,3,1,A simulator of IBM's midrange machines
-51128948,1340862985,2026-12-31,130,27,Espix: A small Unix-like operating system for the ESP32
+51128948,1340862985,2026-12-31,135,31,Espix: A small Unix-like operating system for the ESP32
 51129535,725205304,2026-12-31,3,0,Run and train LLMs and diffusion models locally
-51129845,1517050653,2026-12-31,221,43,"Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP"
-51130170,1519002046,2026-12-31,1360,2,Claude Sift Beacon Evidence
+51129845,1517050653,2026-12-31,224,43,"Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP"
+51130170,1519002046,2026-12-31,1363,2,Claude Sift Beacon Evidence
 51130214,1517592779,2026-12-31,3,0,Unified PyTorch+Triton lib for 1-layer shared KV cache inference and training
 51131211,1514856878,2026-12-31,1,0,WinDroid – Run unmodified Windows 10 Mobile natively on Android
 51132029,812044182,2026-12-31,2,0,MCP Toolbox for Databases
@@ -458,15 +463,16 @@ item,repo_id,created,points,comments,title
 51133356,50497794,2026-12-31,2,0,Show HN: TFC 3.27.01
 51133367,1013641879,2026-12-31,3,0,Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE
 51133763,428422859,2026-12-31,4,2,Nvidia VA-API driver adds zero-copy decoding without CUDA
-51134890,1519002046,2026-12-31,945,616,Claude Sift Beacon Evidence
+51134890,1519002046,2026-12-31,963,619,Claude Sift Beacon Evidence
 51135095,1087058511,2026-12-31,1,0,Neru
 51136831,1510488205,2026-12-31,3,0,"Solstice-project/solstice: A System/38, CISC, and RISC AS/400 emulator"
 51139176,1137883254,2026-12-31,4,0,Awesome Agent Orchestrators
 51139571,20820114,2026-12-31,4,0,What's New in Got Your Back (GYB) v2?
 51139752,1407950271,2026-12-31,15,0,"OpenAI releases math papers on cosmic censorship, Navier-Stokes blowup and more"
 51140041,1407950271,2026-12-31,5,1,Robust blowup in unforced 3D Navier–Stokes [pdf]
+51140099,1519872652,2026-12-31,52,6,Firecracker for macOS
 51140109,1407950271,2026-12-31,4,1,Black hole formation and the concealment of vacuum singularities [pdf]
-51140153,1407950271,2026-12-31,7,3,The Arithmetic Tensor Curve
+51140153,1407950271,2026-12-31,8,3,The Arithmetic Tensor Curve
 51140343,1407950271,2026-12-31,5,0,"OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity"
 51140906,1407950271,2027-01-01,3,0,Failure of weak and strong cosmic censorship in vacuum
 51141560,1407950271,2027-01-01,6,0,Failure of weak and strong cosmic censorship in vacuum
@@ -474,21 +480,33 @@ item,repo_id,created,points,comments,title
 51142317,184166340,2027-01-01,4,1,Basis Universal v3.0.0
 51142541,33614304,2027-01-01,7,0,The Fuck
 51143064,1502519581,2027-01-01,1,0,ZeroKit: Direct-to-Metal UI for Apple platforms in the agentic era
-51143096,1407990784,2027-01-01,29,8,1989 letter and EGA sprites found in unallocated sectors of Prince of Persia
+51143096,1407990784,2027-01-01,32,10,1989 letter and EGA sprites found in unallocated sectors of Prince of Persia
 51143124,1407950271,2027-01-01,5,1,Failure of weak and strong cosmic censorship in vacuum [pdf]
 51143820,1407950271,2027-01-01,2,0,The Arithmetic Tensor Curve
-51143884,965415649,2027-01-01,958,2,Codex Desktop sends raw Git diffs to analytics with analytics disabled
+51143884,965415649,2027-01-01,969,2,Codex Desktop sends raw Git diffs to analytics with analytics disabled
 51144247,1490508481,2027-01-01,1,0,Open Factory Spec
+51145206,1518226639,2027-01-01,108,31,"Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling"
 51145603,1407950271,2027-01-01,9,1,OpenAI claims to have disproved weak and strong cosmic censorship
 51147322,1413350549,2027-01-01,1,0,Zebkit 0.9.0 – Embeddable Chromium 157 library (Apache-2.0)
 51147654,1500991592,2027-01-01,1,0,Show HN: Temperature Range Card* for Home Assistant
+51147777,1520052113,2027-01-01,80,6,DINO.mp4: A tiny vision model compiled to H.264
 51148294,1491852487,2027-01-01,1,0,How HN: Judge-checker – Check if your LLM judge agrees with humans
-51148349,1302772150,2027-01-01,1,1,Git-back end E2EE Markdown note-taking app – made with Kotlin Multiplatform
+51148349,1302772150,2027-01-01,2,1,Git-back end E2EE Markdown note-taking app – made with Kotlin Multiplatform
 51148399,1478090271,2027-01-01,1,0,"melon: Chromium, MV2 and MV3 Extensions, Claude and Codex Agents"
 51148442,1255180606,2027-01-01,1,0,"Odysseus Private, optimized, fast AI on your own computer"
-51148691,1513759930,2027-01-01,4,0,"A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust"
-51148908,23594485,2027-01-01,24,13,A list of disposable email domains
+51148691,1513759930,2027-01-01,5,0,"A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust"
+51148908,23594485,2027-01-01,57,43,A list of disposable email domains
 51148921,1258962324,2027-01-01,2,0,"Agentlas OS Build, share, staff agents from the code assistant you use"
+51149138,1519419666,2027-01-01,2,0,Anticancer Small Molecules: 72 Low-Strain Mutant-Selective Leads
 51149457,246220204,2027-01-01,1,0,Show HN: A P2P video call with no back end: just static files
-51149483,1122859216,2027-01-01,2,0,Show HN: A workflow-agnostic software factory factory
+51149483,1122859216,2027-01-01,3,0,Show HN: A workflow-agnostic software factory factory
 51150031,1507051990,2027-01-01,1,0,Rattle Foundation
+51150997,1407950271,2027-01-01,1,0,The arithmetic tensor curve December 30 – OpenAI/math
+51151341,846156986,2027-01-01,1,1,Escape Launcher 3
+51151662,730832824,2027-01-01,2,0,The Nimble File Format is a new columnar file format
+51152350,1427945033,2027-01-01,2,0,"Aisync: Multi-Agent Context Management, Coordination and Observability"
+51152867,1350419329,2027-01-01,1,0,"OrcaReplay – Time travel for AI agents. Record, replay, fork, debug any agent"
+51153201,810861466,2027-01-01,1,0,"Rig: Harness: Rust library for writing AI agents, and a coding agent on top"
+51153320,35866694,2027-01-01,1,1,"Rocket.Chat unauthenticated account takeover, password reset token leak"
+51153363,1312046247,2027-01-01,2,0,"Show HN: Wianu, an open-source Mac app for streaming services"
+51154224,857307239,2027-01-02,1,0,"NeatoCal: Full year, single page, printable calendar"
